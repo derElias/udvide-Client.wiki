@@ -8,11 +8,11 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 1. [What Problems Do Udvide Resolve?](https://github.com/derElias/udvide-Client/wiki#what-problems-do-udvide-resolve-)
 1. [Which Framework Do Udvide Use?]
 
-## What is Udvide ?
+## What Is Udvide ?
 
 Udvide is an interactive application using AR to show informations about the scanned objects. Udvide was created as part of a programming project at the "Fachhochschule Würzburg-Schweinfurt". 
 
-
+## What Problems Do Udvide Resolves ?
 
 
 
