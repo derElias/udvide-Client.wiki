@@ -26,7 +26,7 @@ We decided to split our project in three sections:
  * [Architecture Section](https://github.com/derElias/udvide-Server/wiki)
  * [Development Section](https://github.com/derElias/udvide-Client/wiki)
 
-## Which Framework Does Udvide use?
+## Which Framework Does Udvide Use ?
 We had to make a fast decision about which Framework we use, so we tested two of the best AR Frameworks available.
 The decision wasn´t easy do we need fast development and performance ("Vuforia") or do we need an open source and
 affordable Framework ("ArToolKit") ?
