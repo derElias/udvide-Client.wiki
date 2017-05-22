@@ -60,7 +60,7 @@ affordable Framework ("ArToolKit") ?
 2. Resolution Problems
 3. Performance
 
-# Decision
+### Decision
 
 Because of the short Development time and the functions that are already implemented in Vuforia we decided to use it.
 
