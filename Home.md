@@ -3,7 +3,7 @@
 
 1. [What Is Udvide ?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
 1. [What Problem Does Udvide Solve?](https://github.com/derElias/udvide-Client/wiki#what-problems-does-udvide-solve-)
-1. [Which Framework Do Udvide Use?]
+1. [Why Does Udvide Use Vuforia?](https://github.com/derElias/udvide-Client/wiki#why-does-udvide-use-vuforia-)
 
 ## What Is Udvide ?
 
@@ -25,5 +25,5 @@ We decided to split our project in three sections:
  * [Architecture Section](https://github.com/derElias/udvide-Server/wiki)
  * [Development Section](https://github.com/derElias/udvide-Client/wiki)
 
-
+## Why Does Udvide Use Vuforia ?
 
