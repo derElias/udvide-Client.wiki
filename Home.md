@@ -4,7 +4,7 @@
 
 1. [What Is Udvide ?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
 1. [What Problem Does Udvide Solve?](https://github.com/derElias/udvide-Client/wiki#what-problems-does-udvide-solve-)
-1. [Why Does Udvide Use Vuforia?](https://github.com/derElias/udvide-Client/wiki#why-does-udvide-use-vuforia-)
+1. [Which Framework Does Udvide Use?](https://github.com/derElias/udvide-Client/wiki#which-framework-does-udvide-use-)
 
 ## What Is Udvide ?
 
@@ -26,8 +26,7 @@ We decided to split our project in three sections:
  * [Architecture Section](https://github.com/derElias/udvide-Server/wiki)
  * [Development Section](https://github.com/derElias/udvide-Client/wiki)
 
-## Why Does Udvide Use Vuforia ?
-
+## Which Framework Does Udvide use?
 We had to make a fast decision about which Framework we use, so we tested two of the best AR Frameworks available.
 The decision wasn´t easy do we need fast development and performance ("Vuforia") or do we need an open source and
 affordable Framework ("ArToolKit") ?
