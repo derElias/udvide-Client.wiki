@@ -8,7 +8,7 @@
 
 ## What Is Udvide ?
 
-Udvide is an interactive application using AR to show informations about the scanned objects. Udvide was created as part of a programming project at the "Fachhochschule Würzburg-Schweinfurt". 
+Udvide is an interactive application using AR to show informations about the scanned objects. Udvide was created as part of a programming project at the "Hochschule für angewandte Wissenschaften Würzburg-Schweinfurt". 
 
 ## What Problem Does Udvide Solve ?
 
@@ -29,7 +29,7 @@ We decided to split our project in three sections:
 ## Which Framework Does Udvide Use ?
 We had to make a fast decision about which Framework we use, so we tested two of the best AR Frameworks available.
 The decision wasn't easy do we need fast development and performance ("Vuforia") or do we need an open source and
-affordable Framework ("ArToolKit") ?
+affordable Framework ("ARToolKit") ?
 
 
 ### Vuforia
