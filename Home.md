@@ -1,5 +1,6 @@
 # Udvide
 
+![](http://www.meier-motorsport.ch/images/Work_in_Progress_Header.png)
 
 1. [What Is Udvide ?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
 1. [What Problem Does Udvide Solve?](https://github.com/derElias/udvide-Client/wiki#what-problems-does-udvide-solve-)
