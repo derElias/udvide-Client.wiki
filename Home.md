@@ -28,3 +28,40 @@ We decided to split our project in three sections:
 
 ## Why Does Udvide Use Vuforia ?
 
+We had to make a fast decision about which Framework we use, so we tested two of the best AR Frameworks available.
+The decision wasn´t easy do we need fast development and performance ("Vuforia") or do we need an open source and
+affordable Framework ("ArToolKit") ?
+
+
+### Vuforia
+
+**Pro**
+
+1. Compatibility
+2. Functions
+3. Many Developers
+4. Designed by Qualcomm
+5. Performance
+
+**Contra**
+
+1. Pricing
+
+### ARToolKit
+
+**Pro**
+
+1. OpenSource
+2. Pricing
+
+**Contra**
+
+1. Compatibility
+2. Resolution Problems
+3. Performance
+
+# Decision
+
+Because of the short Development time and the functions that are already implemented in Vuforia we decided to use it.
+
+
