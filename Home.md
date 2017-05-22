@@ -4,8 +4,8 @@ Dieses Repository richtet sich an Entwickler mobiler Softwaresysteme, die das Ud
 
 Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmierprojekts im Sommersemester an der Fachhochschule Würzburg-Schweinfurt erstellt wird. Es stellt moderne Augmented-Reality-Anwendung dar, die es Nutzern ermöglicht, Informationen zu Objekten in ihrer unmittelbaren Nähe mittels einer mobilen Androidapplikation zu erhalten. <br /> Mögliche Anwendungsgebiete sind dabei der Einsatz in öffentlichen Institutionen, Bürogebäuden, Museen und Ausstellungen.
 
-1. [What Is Udvide ?]
-1. [What Problems Do Udvide Resolve?]
+1. [What Is Udvide ?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
+1. [What Problems Do Udvide Resolve?](https://github.com/derElias/udvide-Client/wiki#what-problems-do-udvide-resolve-)
 1. [Which Framework Do Udvide Use?]
 
 ## What is Udvide ?
