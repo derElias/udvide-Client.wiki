@@ -28,7 +28,7 @@ We decided to split our project in three sections:
 
 ## Which Framework Does Udvide Use ?
 We had to make a fast decision about which Framework we use, so we tested two of the best AR Frameworks available.
-The decision wasn´t easy do we need fast development and performance ("Vuforia") or do we need an open source and
+The decision wasn't easy do we need fast development and performance ("Vuforia") or do we need an open source and
 affordable Framework ("ArToolKit") ?
 
 
