@@ -38,10 +38,10 @@ affordable Framework ("ARToolKit") ?
 **Pro**
 
 1. Compatibility
-2. Functions
-3. Many Developers
-4. Designed by Qualcomm
-5. Performance
+1. Functions
+1. Many Developers
+1. Designed by Qualcomm
+1. Performance
 
 **Contra**
 
@@ -52,13 +52,13 @@ affordable Framework ("ARToolKit") ?
 **Pro**
 
 1. OpenSource
-2. Pricing
+1. Pricing
 
 **Contra**
 
 1. Compatibility
-2. Resolution Problems
-3. Performance
+1. Resolution Problems
+1. Performance
 
 ### Decision
 
