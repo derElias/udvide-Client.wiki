@@ -62,6 +62,6 @@ affordable Framework ("ARToolKit") ?
 
 ### Decision
 
-Because of the short Development time and the functions that are already implemented in Vuforia we decided to use it.
+Because of the short Development time and the functions, that are already implemented in Vuforia we decided to use it.
 
 ## How To Use Udvide ?
