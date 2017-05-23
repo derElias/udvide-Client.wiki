@@ -2,9 +2,10 @@
 
 ![](http://www.meier-motorsport.ch/images/Work_in_Progress_Header.png)
 
-1. [What Is Udvide ?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
+1. [What Is Udvide?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
 1. [What Problem Does Udvide Solve?](https://github.com/derElias/udvide-Client/wiki#what-problems-does-udvide-solve-)
 1. [Which Framework Does Udvide Use?](https://github.com/derElias/udvide-Client/wiki#which-framework-does-udvide-use-)
+1. [How To Use Udvide?](https://github.com/derElias/udvide-Client/wiki#how-to-use-udvide-)
 
 ## What Is Udvide ?
 
@@ -63,4 +64,4 @@ affordable Framework ("ARToolKit") ?
 
 Because of the short Development time and the functions that are already implemented in Vuforia we decided to use it.
 
-
+## How To Use Udvide ?
