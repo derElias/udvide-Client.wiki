@@ -1,14 +1,14 @@
 # TargetContainer
 
 `public class TargetContainer`  
-This class is used for the Target History and allows to store a List of [Targets](). The class is Serializable and its fields are public so [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) works with it.
+This class is used for the Target History and allows to store a List of [[Target|Target]]. The class is Serializable and its fields are public so [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) works with it.
 
 # Public Fields  
 
 ### targets
 
 `public List<Target> targets`  
-A list of [Targets](), which will be used by the History
+A list of [[Target|Target]], which will be used by the History
 
 # Public Constructor  
 
@@ -18,7 +18,7 @@ A list of [Targets](), which will be used by the History
 
 |Parameters||
 |---|---|
-|targets|List<[Target]()>: the list of Targets for this TargetContainer|
+|targets|List<[[Target|Target]]>: the list of Targets for this TargetContainer|
 
 # Public Methods
 
@@ -29,4 +29,4 @@ Simple getter method. Returns [targets](#targets)
 
 |Returns||
 |---|---|
-|List<[Target]()>|the list of Targets saved in [targets](#targets)|
+|List<[[Target|Target]]>|the list of Targets saved in [targets](#targets)|
