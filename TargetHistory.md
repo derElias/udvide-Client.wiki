@@ -1,7 +1,7 @@
 # TargetHistory
 
 `public static class TargetHistory`  
-This class covers methods for the Target History. The history is a JSON File called "targetHistory.json" that gets saved on the external storage of your device. The JSON file contains a [TargetContainer](), which contains a list of [Targets]().  
+This class covers methods for the Target History. The history is a JSON File called "targetHistory.json" that gets saved on the external storage of your device. The JSON file contains a [TargetContainer|TargetContainer], which contains a list of [Targets|Target].  
 
 # Summary
 
@@ -25,20 +25,20 @@ This class covers methods for the Target History. The history is a JSON File cal
 
 ### AddTarget
 `void AddTarget(Target mTarget)`  
-If the history already contains a [Target]() with the same name as mTarget (case sensitive), delete the [Target]() in the history, then add mTarget to the history.    
-This way the TargetText will be updated in case it changed and the most recently scanned [Target]() is always at the end of the List.
+If the history already contains a [Targets|Target] with the same name as mTarget (case sensitive), delete the [Targets|Target] in the history, then add mTarget to the history.    
+This way the TargetText will be updated in case it changed and the most recently scanned [Targets|Target] is always at the end of the List.
 
 |Parameters||
 |---|---|
-|mTarget|[Target](): the Target you want to add to the history|
+|mTarget|[Targets|Target]: the Target you want to add to the history|
 
 ### ClearHistory
 `void ClearHistory()`  
-Writes a JSON representation to the targetHistory.json file that is equal to a [TargetContainer]() that contains an empty list in targets. Basically resetting the history, so it's empty again.
+Writes a JSON representation to the targetHistory.json file that is equal to a [TargetContainer|TargetContainer] that contains an empty list in targets. Basically resetting the history, so it's empty again.
 
 ### DeleteTarget
 `void DeleteTarget(string targetName)`  
-If a [Target]() with targetName as its name exists in the history, delete that entry and update the history.
+If a [Targets|Target] with targetName as its name exists in the history, delete that entry and update the history.
 
 |Parameters||
 |---|---|
@@ -46,7 +46,7 @@ If a [Target]() with targetName as its name exists in the history, delete that e
 
 ### Exists
 `bool Exists(string targetName)`  
-Loops through the List of [Targets]() in the current history and returns true if the name of a [Target]() matches with targetName (case sensitive), else return false.
+Loops through the List of [Targets|Target] in the current history and returns true if the name of a [Target|Target] matches with targetName (case sensitive), else return false.
 
 |Parameters||
 |---|---|
@@ -66,16 +66,16 @@ returns the path where the targetHistory.json file is stored. File gets created 
 
 ### GetLastTarget
 `Target GetLastTarget()`  
-Returns the last item of the history, which is always the most recently scanned [Target](). If the history is empty, return null
+Returns the last item of the history, which is always the most recently scanned [Targets|Target]. If the history is empty, return null
 
 |Returns||
 |---|---|
-|[Target]()| the most recently scanned Target|
+|[Targets|Target]| the most recently scanned Target|
 
 ### GetTarget
 `Target GetTarget(string targetName)`  
-Get a List with all [Targets]() of the history, then loop through the List to find a [Target]() with targetName as its name (case sensitive).  
-if such a [Target]() exists, return it, else, return null.
+Get a List with all [Targets|Target] of the history, then loop through the List to find a [Targets|Target] with targetName as its name (case sensitive).  
+if such a [Targets|Target] exists, return it, else, return null.
 
 |Parameters||
 |---|---|
@@ -83,19 +83,19 @@ if such a [Target]() exists, return it, else, return null.
 
 |Returns||
 |---|---|
-|[Target]()|the Target in the history that has targetName as its name or null if there is no Target with such name|
+|[Targets|Target]|the Target in the history that has targetName as its name or null if there is no Target with such name|
 
 ### GetTargetContainer
 `TargetContainer GetTargetContainer()`  
-Takes the content in the targetHistory.json file and converts it to a [TargetContainer]() using Unity's [JsonUtility.FromJson](https://docs.unity3d.com/ScriptReference/JsonUtility.FromJson.html).
+Takes the content in the targetHistory.json file and converts it to a [TargetContainer|TargetContainer] using Unity's [JsonUtility.FromJson](https://docs.unity3d.com/ScriptReference/JsonUtility.FromJson.html).
 
 |Returns||
 |---|---|
-|[TargetContainer]()|an up to date version of the current history|
+|[TargetContainer|TargetContainer]|an up to date version of the current history|
 
 ### GetTargetList
 `List<Target> GetTargetList()`  
-Returns a List with all [Targets]() that are currently stored in the targetHistory.json file.
+Returns a List with all [Targets|Target] that are currently stored in the targetHistory.json file.
 
 |Returns||
 |---|---|
@@ -112,8 +112,8 @@ returns the whole text of the targetHistory.json file.
 
 ### WriteToHistory
 `void WriteToHistory(TargetContainer tc)`  
-Generate a JSON representation of the public fields of a [TargetContainer]() using Unity's [JsonUtility.ToJson](https://docs.unity3d.com/ScriptReference/JsonUtility.ToJson.html) and then writes the result to the targetHistory.json file.
+Generate a JSON representation of the public fields of a [TargetContainer|TargetContainer] using Unity's [JsonUtility.ToJson](https://docs.unity3d.com/ScriptReference/JsonUtility.ToJson.html) and then writes the result to the targetHistory.json file.
 
 |Parameters||
 |---|---|
-|tc|[TargetContainer](): the TargetContainer you want to convert to JSON|
+|tc|[TargetContainer|TargetContainer]: the TargetContainer you want to convert to JSON|
