@@ -1,7 +1,7 @@
 # TargetContainer
 
 `public class TargetContainer`  
-This class is used for the Target History and allows to store a List of [[Target|Target]]. The class is Serializable and its fields are public so [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) works with it.
+This class is used for the [[Target History|TargetHistory]] and allows to store a List of [[Target|Target]]. The class is Serializable and its fields are public so [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) works with it.
 
 # Public Fields  
 
