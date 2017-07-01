@@ -23,8 +23,8 @@ The text that gets displayed when scanning the Target
 
 |Parameters||
 |---|---|
-|name|string: |
-|text|string: |
+|name|string: the [name](#text) of the Target|
+|text|string: the [text](#text) that the Target can display|
 
 # Public Methods
 
