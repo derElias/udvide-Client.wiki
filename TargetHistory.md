@@ -1,7 +1,7 @@
 # TargetHistory
 
 `public static class TargetHistory`  
-This class covers methods for the Target History. The history is a JSON File called "targetHistory.json" that gets saved on the external storage of your device. The JSON file contains a [[TargetContainer|TargetContainer]], which contains a list of [[Targets|Target]].  
+This class covers methods for the [[Target History|TargetHistory]]. The history is a JSON File called "targetHistory.json" that gets saved on the external storage of your device. The JSON file contains a [[TargetContainer|TargetContainer]], which contains a list of [[Targets|Target]].  
 
 # Summary
 
