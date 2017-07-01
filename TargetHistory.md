@@ -1,25 +1,23 @@
-# * WIP * WIP * WIP * 
-
 # TargetHistory
 
 `public static class TargetHistory`  
-This class covers methods for the Target History. The History is a JSON File called "targetHistory.json" that gets saved on the external storage of your device. The JSON file contains a [TargetContainer](), which contains a list of [Targets]().  
+This class covers methods for the Target History. The history is a JSON File called "targetHistory.json" that gets saved on the external storage of your device. The JSON file contains a [TargetContainer](), which contains a list of [Targets]().  
 
 # Summary
 
 |public static methods||
 |---|---|
-|[string GetHistoryPath()](#gethistorypath)|Returns the storage path the targetHistory.json file|
+|[string GetHistoryPath()](#gethistorypath)|Returns the storage path of the targetHistory.json file|
 |[string ReadFromHistory()](#readfromhistory)|Returns the whole text of the targetHistory.json file|
-|[void WriteToHistory(TargetContainer tc)](#writetohistory)|Converts a TargetContainer to JSON format and writes it to the History|
-|[void ClearHistory()](#clearhistory)|Resets the History to an empty list|
-|[TargetContainer GetTargetContainer()](#gettargetcontainer)|Returns an Object of MarkerContainer that contains all Targets in the current targetHistory.json file|
-|[void AddTarget(Target mTarget)](#addtarget)|Adds a new Target to the History, if a Target with the same name already exists, remove the older Target|
+|[void WriteToHistory (TargetContainer tc)](#writetohistory)|Converts a TargetContainer to JSON format and writes it to the history|
+|[void ClearHistory()](#clearhistory)|Resets the history to an empty list|
+|[TargetContainer GetTargetContainer()](#gettargetcontainer)|Returns an Object of TargetContainer that contains all Targets in the current targetHistory.json file|
+|[void AddTarget(Target mTarget)](#addtarget)|Adds a new Target to the history. If a Target with the same name already exists, remove the older Target|
 |[List<Target> GetTargetList()](#gettargetlist)|Returns a List with all Targets that are currently stored in the targetHistory.json file|
 |[Target GetTarget(string targetName)](#gettarget)|Searches for a Target in the targetHistory.json file that has the same name as targetName <br>if such a Target exists, return it|
-|[bool Exists(string targetName)](#exists)|Returns true if a Target with the same name already exists in the History|
+|[bool Exists(string targetName)](#exists)|Returns true if a Target with the same name already exists in the history|
 |[Target GetLastTarget()](#getlasttarget)|Returns the most recently scanned Target|
-|[void DeleteTarget(string targetName)](#deletetarget)|Deletes the Target from the history|
+|[void DeleteTarget(string targetName)](#deletetarget)|Deletes a Target from the history|
 
 # Public Static Methods
 
@@ -50,7 +48,7 @@ Generate a JSON representation of the public fields of a [TargetContainer]() usi
 
 ### ClearHistory
 `void ClearHistory()`  
-Writes a JSON representation to the targetHistory.json file that is equal to a [TargetContainer]() that contains an empty list in targets. Basically resetting the History, so it's empty again.
+Writes a JSON representation to the targetHistory.json file that is equal to a [TargetContainer]() that contains an empty list in targets. Basically resetting the history, so it's empty again.
 
 ### GetTargetContainer
 `TargetContainer GetTargetContainer()`  
@@ -62,25 +60,25 @@ Takes the content in the targetHistory.json file and converts it to a [TargetCon
 
 ### AddTarget
 `void AddTarget(Target mTarget)`  
-If the History already contains a target with the same name as mTarget (case sensitive), delete the Target in the History, then add mTarget to the History.    
-This way the TargetText will be updated in case it changed and the most recently scanned Target is always at the end of the List.
+If the history already contains a [Target]() with the same name as mTarget (case sensitive), delete the [Target]() in the history, then add mTarget to the history.    
+This way the TargetText will be updated in case it changed and the most recently scanned [Target]() is always at the end of the List.
 
 |Parameters||
 |---|---|
-|mTarget|[Target](): the Target you want to add to the History|
+|mTarget|[Target](): the Target you want to add to the history|
 
 ### GetTargetList
 `List<Target> GetTargetList()`  
-Returns a List with all Targets that are currently stored in the targetHistory.json file.
+Returns a List with all [Targets]() that are currently stored in the targetHistory.json file.
 
 |Returns||
 |---|---|
-|List<Target>|a List with all Target in the History|
+|List<Target>|a List with all Target in the history|
 
 ### GetTarget
 `Target GetTarget(string targetName)`  
-Get a List with all Targets of the History, then loop through the List to find a Target with targetName as its name (case sensitive).  
-if such a Target exists, return it, else, return null.
+Get a List with all [Targets]() of the history, then loop through the List to find a [Target]() with targetName as its name (case sensitive).  
+if such a [Target]() exists, return it, else, return null.
 
 |Parameters||
 |---|---|
@@ -88,11 +86,11 @@ if such a Target exists, return it, else, return null.
 
 |Returns||
 |---|---|
-|Target|the Target in the History that has targetName as its name or null if there is no Target with such name|
+|[Target]()|the Target in the history that has targetName as its name or null if there is no Target with such name|
 
 ### Exists
 `bool Exists(string targetName)`  
-Loops through the List of Targets in the current History and returns true if the name of a Target matches with targetName (case sensitive), else return false.
+Loops through the List of [Targets]() in the current history and returns true if the name of a [Target]() matches with targetName (case sensitive), else return false.
 
 |Parameters||
 |---|---|
@@ -100,19 +98,19 @@ Loops through the List of Targets in the current History and returns true if the
 
 |Returns||
 |---|---|
-|bool|return true if a Target with targetName as its name exists in the current version of the History, else return false|
+|bool|return true if a Target with targetName as its name exists in the current version of the history, else return false|
 
 ### GetLastTarget
 `Target GetLastTarget()`  
-Returns the last item of the History, which is always the most recently scanned Target. If the History is empty, return null
+Returns the last item of the history, which is always the most recently scanned [Target](). If the history is empty, return null
 
 |Returns||
 |---|---|
-|Target| the most recently scanned Target|
+|[Target]()| the most recently scanned Target|
 
 ### DeleteTarget
 `void DeleteTarget(string targetName)`  
-If a Target with targetName as its name exists in the History, delete that entry and update the History.
+If a [Target]() with targetName as its name exists in the history, delete that entry and update the history.
 
 |Parameters||
 |---|---|
