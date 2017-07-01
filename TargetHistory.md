@@ -5,19 +5,21 @@ This class covers methods for the Target History. The history is a JSON File cal
 
 # Summary
 
-|public static methods||
-|---|---|
-|[void AddTarget(Target mTarget)](#addtarget)|Adds a new Target to the history. If a Target with the same name already exists, remove the older Target|
-|[void ClearHistory()](#clearhistory)|Resets the history to an empty list|
-|[void DeleteTarget(string targetName)](#deletetarget)|Deletes a Target from the history|
-|[bool Exists(string targetName)](#exists)|Returns true if a Target with the same name already exists in the history|
-|[string GetHistoryPath()](#gethistorypath)|Returns the storage path of the targetHistory.json file|
-|[Target GetLastTarget()](#getlasttarget)|Returns the most recently scanned Target|
-|[Target GetTarget(string targetName)](#gettarget)|Searches for a Target in the targetHistory.json file that has the same name as targetName <br>if such a Target exists, return it|
-|[TargetContainer GetTargetContainer()](#gettargetcontainer)|Returns an Object of TargetContainer that contains all Targets in the current targetHistory.json file|
-|[List<Target> GetTargetList()](#gettargetlist)|Returns a List with all Targets that are currently stored in the targetHistory.json file|
-|[string ReadFromHistory()](#readfromhistory)|Returns the whole text of the targetHistory.json file|
-|[void WriteToHistory (TargetContainer tc)](#writetohistory)|Converts a TargetContainer to JSON format and writes it to the history|
+## Public Static Methods
+
+|Returns|Method|Comment|
+|---|---|---|
+|void| [AddTarget(Target mTarget)](#addtarget)|Adds a new Target to the history. If a Target with the same name already exists, remove the older Target|
+|void |[ClearHistory()](#clearhistory)|Resets the history to an empty list|
+|void |[DeleteTarget(string targetName)](#deletetarget)|Deletes a Target from the history|
+|bool |[Exists(string targetName)](#exists)|Returns true if a Target with the same name already exists in the history|
+|string |[GetHistoryPath()](#gethistorypath)|Returns the storage path of the targetHistory.json file|
+|Target |[GetLastTarget()](#getlasttarget)|Returns the most recently scanned Target|
+|Target |[GetTarget(string targetName)](#gettarget)|Searches for a Target in the targetHistory.json file that has the same name as targetName. If such a Target exists, return it|
+|TargetContainer |[GetTargetContainer()](#gettargetcontainer)|Returns an Object of TargetContainer that contains all Targets in the current targetHistory.json file|
+|List<Target> |[GetTargetList()](#gettargetlist)|Returns a List with all Targets that are currently stored in the targetHistory.json file|
+|string |[ReadFromHistory()](#readfromhistory)|Returns the whole text of the targetHistory.json file|
+|void |[WriteToHistory (TargetContainer tc)](#writetohistory)|Converts a TargetContainer to JSON format and writes it to the history|
 
 # Public Static Methods
 
