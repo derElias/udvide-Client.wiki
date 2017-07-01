@@ -1,7 +1,7 @@
 # Target
 
 `public class Target`  
-This class is also used for the [[Target History|TargetHistory]]. The class is Serializable and its fields are public so [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) works with it.
+A Target consist of a name and a text. The text is what gets displayed when the Target is scanned. The class is Serializable and its fields are public so [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html) works with it and is also used for the [[Target History|TargetHistory]].
 
 # Public Fields  
 
