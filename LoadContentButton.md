@@ -1,7 +1,9 @@
+* WIP * WIP * WIP * WIP * WIP *
+
 # LoadContentButton
 
 `public class LoadContentButton : MonoBehaviour`  
-This Script provides functionality for the Button
+This Script is used for the LoadContentButton. It allows to set the the text of a specific Target in the history Text
 
 # Summary
 
@@ -9,26 +11,26 @@ This Script provides functionality for the Button
 |Access|Type|Name|Comment|
 |---|---|---|---|
 |public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|button|The Button itself|
-|public|Text|nameLabel|The text on the Button|
+|public|[Text](https://docs.unity3d.com/ScriptReference/UI.Text.html)|nameLabel|The text on the Button|
 |private|Target|target|The Target the Button was made for|
-|private|HistoryScrollList|scrollList|A reference to the HistoryScrollList|
+|private|HistoryScrollList|scrollList|The parent gameobject|
 
 ## Methods
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-||void|[Start()](#start)|Start is called on the frame when a script is enabled just before any of the Update methods is called the first time|
-|public|void|[HandleClick()](#handleclick)||
-|public|void|[Setup(Target currentTarget, HistoryScrollList currentScrollList)](#setup)||
+||void|[Start()](#start)|Calls HandleClick(), when the button gets clicked|
+|public|void|[HandleClick()](#handleclick)|Puts the Text from target in the history text field|
+|public|void|[Setup(Target currentTarget, HistoryScrollList currentScrollList)](#setup)|Sets the values for the fields|
 
 # Fields
 
 ### button
 `public [Button](https://docs.unity3d.com/ScriptReference/UI.Button.html) button`
-The Button gameobject for this class
+The button gameobject for this class
 
 ### nameLabel
-`public Text nameLabel`
+`public [Text](https://docs.unity3d.com/ScriptReference/UI.Text.html) nameLabel`
 The text that gets displayed on the Button
 
 ### target
@@ -43,9 +45,18 @@ A reference to the HistoryScrollList, which will contains all LoadContentButtons
 
 ### Start
 `void Start()`
+See [MonoBehaviour.Start](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Start.html?_ga=2.106201923.1728625481.1499078942-403040647.1490457354)  
+Adds a Listener to button, so whenever the button gets clicked call [HandleClick()](#handleclick)
 
 ### HandleClick
 `public void HandleClick()`
+Puts the Text from target in the history text field
 
 ### Setup
 `public void Setup(Target currentTarget, HistoryScrollList currentScrollList)`
+Sets the values for the fields
+
+|Parameters||
+|---|---|
+|currentTarget|Target: The Target|
+|currentScrollList|HistoryScrollList: A reference to the HistoryScrollList, the parent gameobject|
