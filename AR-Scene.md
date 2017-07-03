@@ -102,7 +102,7 @@ Children: none
 ### HistoryPanel
 
 Components:  
-Active: true  
+Active: false  
 Parent: [Canvas](#canvas)  
 Children: [ButtonPanel](#buttonpanel)  
 
@@ -249,7 +249,7 @@ Children: none
 ### DeleteConfirmWindow
 
 Components:  
-Active: true  
+Active: false  
 Parent: none  
 Children: none  
 
