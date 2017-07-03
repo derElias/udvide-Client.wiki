@@ -5,6 +5,7 @@
 1. [What Is Udvide?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
 1. [What Problem Does Udvide Solve?](https://github.com/derElias/udvide-Client/wiki#what-problems-does-udvide-solve-)
 1. [Which Framework Does Udvide Use?](https://github.com/derElias/udvide-Client/wiki#which-framework-does-udvide-use-)
+1. [How Do I Install It As A Developer?](https://github.com/derElias/udvide-Client/wiki#how-do-i-install-it-as-a-developer-)
 1. [Scripting](https://github.com/derElias/udvide-Client/wiki#scripting)
 
 ## What Is Udvide ?
@@ -64,5 +65,6 @@ affordable Framework ("ARToolKit") ?
 
 Because of the short Development time and the functions, that are already implemented in Vuforia we decided to use it.
 
-
+# How Do I Install It As A Developer?
 # Scripting
+
