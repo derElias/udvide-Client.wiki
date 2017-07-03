@@ -1,5 +1,7 @@
 # AR Scene
 
+//TODO, Problem: Objects with same name
+
 # Object Hirarchy
 
 * [ARCamera](#arcamera)
