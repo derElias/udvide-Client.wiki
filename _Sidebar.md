@@ -6,7 +6,7 @@ Navigation goes her:
 * [What Is Udvide?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
 * [What Problem Does Udvide Solve?](https://github.com/derElias/udvide-Client/wiki#what-problems-does-udvide-solve-)
 * [How Do I Install It As A Developer?](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
-* [Scripting]
+* [Scripting]()
 * *  [Assets](https://github.com/derElias/udvide-Client/wiki/Assets)
 * *  [SimpleCloudHandler](https://github.com/derElias/udvide-Client/wiki/SimpleCloudHandler)
 * *  [Target](https://github.com/derElias/udvide-Client/wiki/Target)
