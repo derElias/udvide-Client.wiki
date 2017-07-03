@@ -3,6 +3,7 @@
 # HistoryScrollList
 
 `public class HistoryScrollList : MonoBehaviour`  
+The scroll view that handles the [[LoadContentButtons|LoadContentButton]] for the History
 
 # Summary
 
