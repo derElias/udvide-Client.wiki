@@ -19,6 +19,11 @@ Utility functions for working with [JSON data](https://docs.unity3d.com/ScriptRe
 
 # FrameWork
 
+We had to make a fast decision about which Framework we use, so we tested two of the best AR Frameworks available.
+The decision wasn't easy do we need fast development and performance ("Vuforia") or do we need an open source and
+affordable Framework ("ARToolKit") ?
+
+
 ### Vuforia
 
 **Pro**
@@ -45,3 +50,8 @@ Utility functions for working with [JSON data](https://docs.unity3d.com/ScriptRe
 1. Compatibility
 1. Resolution Problems
 1. Performance
+
+
+### Decision
+
+Because of the short Development time and the functions, that are already implemented in Vuforia we decided to use it.
