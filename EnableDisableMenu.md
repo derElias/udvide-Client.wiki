@@ -13,4 +13,11 @@ The button for each menu.
 ### ObjectOpen
 
 `Gameobject ObjectOpen`
-The name of the Object that should be closed if the other is getting 
+The name of the Object that should be closed if the other is getting opened
+
+# Public Methods
+
+### PopUp
+
+`void PopUp()`
+Check if a object is opened and close it or open it.
