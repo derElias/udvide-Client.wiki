@@ -89,10 +89,10 @@ Children: [FHWS](#fhws), [Facebook](#facebook)
 
 ### FHWS
 
-Components:  
-Active: true  
-Parent: [MenuPanel](#menupanel)  
-Children: none  
+  Components:  
+  Active: true  
+  Parent: [MenuPanel](#menupanel)  
+  Children: none  
 
 ### Facebook
 
