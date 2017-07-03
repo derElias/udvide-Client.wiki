@@ -10,10 +10,27 @@ SimpleCloudHandler is a by Vuforia defined class, to allow handling the Cloudrec
 
 `GameObject Text`
 
-## HistoryText
+The used ImageTarget
 
-`GameObject HistoryText`
 
-## statusUpdate
+### statusUpdate
 
-`TextMeshProUGUI HistoryText`
+`TextMeshProUGUI statusUpdate`
+
+Status of the Internet Connection
+ 
+
+# Coroutine
+
+### GetTextFromWWW
+
+Coroutine downloading the text from an url and setting the `Text.text` to `www.text`
+
+`GetTextFromWWW(String targetName, string url)`
+
+|Parameters||
+|---|---|
+|targetName|string: the [targetName](#targetName)|
+|url|string: the [url](#url) where the Target Informations are saved|
+
+
