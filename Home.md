@@ -34,32 +34,7 @@ The decision wasn't easy do we need fast development and performance ("Vuforia")
 affordable Framework ("ARToolKit") ?
 
 
-### Vuforia
 
-**Pro**
-
-1. Compatibility
-1. Functions
-1. Many Developers
-1. Designed by Qualcomm
-1. Performance
-
-**Contra**
-
-1. Pricing
-
-### ARToolKit
-
-**Pro**
-
-1. OpenSource
-1. Pricing
-
-**Contra**
-
-1. Compatibility
-1. Resolution Problems
-1. Performance
 
 ### Decision
 
