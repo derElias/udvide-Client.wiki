@@ -78,7 +78,7 @@ Children: none
 Components:  
 Active: true  
 Parent: none  
-Children: [MenuPanel](#menupanel), [HistoryPanel](#historypanel)  
+Children: [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
 
 ### MenuPanel
 
@@ -245,49 +245,49 @@ Children: none
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [HistoryPanel](#historypanel)  
+Children: none    
 
 ### DeleteConfirmWindow
 
 Components:  
 Active: false  
-Parent: none  
-Children: none  
+Parent: [HistoryPanel](#historypanel)  
+Children: [Message](#message), [DeleteYesButton](#deleteyesbutton), [DeleteNoButton](#deletenobutton)    
 
 ### Message
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [DeleteConfirmWindow](#deleteconfirmwindow)    
 Children: none  
 
 ### DeleteYesButton
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [DeleteConfirmWindow](#deleteconfirmwindow)    
+Children: [YesText](#yestext)  
 
 ### YesText
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [DeleteYesButton](#deleteyesbutton)    
 Children: none  
 
 ### DeleteNoButton
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [DeleteConfirmWindow](#deleteconfirmwindow)    
+Children: [NoText](#notext)  
 
 ### NoText
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [DeleteNoButton](#deletenobutton)    
 Children: none  
 
 ### MenuBar
@@ -351,13 +351,13 @@ Children: none
 Components:  
 Active: true  
 Parent: none  
-Children: none  
+Children: [ImageTarget](#imagetarget)  
 
 ### ImageTarget
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [CloudRecognition](#cloudrecognition)    
 Children: none  
 
 ### LastTarget
@@ -380,5 +380,3 @@ Components:
 Active: true  
 Parent: none  
 Children: none  
-
-
