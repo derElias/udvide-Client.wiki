@@ -65,3 +65,4 @@ affordable Framework ("ARToolKit") ?
 Because of the short Development time and the functions, that are already implemented in Vuforia we decided to use it.
 
 
+# Scripting
