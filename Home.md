@@ -29,5 +29,20 @@ We decided to split our project in three sections:
 
 
 # How Do I Install It As A Developer?
+
+1. Install [Unity3D](https://store.unity.com/de/?_ga=2.216510422.1388146578.1499082851-1101177682.1499082851)
+1. Clone the [Client Repository](https://github.com/derElias/udvide-Client)
+1. Add the used [Assets](https://github.com/derElias/udvide-Client/wiki/Assets)
+1. Load the AR Scene under UdvideScripts folder
+
 # Scripting
 
+1. [Assets](https://github.com/derElias/udvide-Client/wiki/Assets)
+1. [SimpleCloudHandler](https://github.com/derElias/udvide-Client/wiki/SimpleCloudHandler)
+1. [Target](https://github.com/derElias/udvide-Client/wiki/Target)
+1. [TargetContainer](https://github.com/derElias/udvide-Client/wiki/TargetContainer)
+1. [TargetHistory](https://github.com/derElias/udvide-Client/wiki/TargetHistory)
+1. [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)
+1. [EnableDisableMenu](https://github.com/derElias/udvide-Client/wiki/EnableDisableMenu)
+1. [Link](https://github.com/derElias/udvide-Client/wiki/Link)
+1. [FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)
