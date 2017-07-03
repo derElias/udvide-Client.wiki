@@ -1,6 +1,7 @@
 # EnableDisableMenu
 
 `public class EnableDisableMenu`
+
 A Script allowing opening the Menus in the Toolbar without overlapping it.
 
 # Public Fields
@@ -8,6 +9,7 @@ A Script allowing opening the Menus in the Toolbar without overlapping it.
 ### EnableDisable
 
 `GameObject EnableDisable`
+
 The button for each menu.
 
 ### ObjectOpen
