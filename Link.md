@@ -1,6 +1,7 @@
 # Link
 
 `public class Link`
+
 A class containing all the URL´s attached to the application.
 
 # Protected Methods
@@ -8,6 +9,7 @@ A class containing all the URL´s attached to the application.
 ### CheckPackageAppIsPresent
 
 `bool CheckPackageAppIsPresent(string package)`
+
 Checks using the package name if an application is installed on the Device. 
 
 |Parameters||
