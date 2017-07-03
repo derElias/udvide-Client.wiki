@@ -33,12 +33,3 @@ We decided to split our project in three sections:
 
 # Scripting
 
-1. [Assets](https://github.com/derElias/udvide-Client/wiki/Assets)
-1. [SimpleCloudHandler](https://github.com/derElias/udvide-Client/wiki/SimpleCloudHandler)
-1. [Target](https://github.com/derElias/udvide-Client/wiki/Target)
-1. [TargetContainer](https://github.com/derElias/udvide-Client/wiki/TargetContainer)
-1. [TargetHistory](https://github.com/derElias/udvide-Client/wiki/TargetHistory)
-1. [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)
-1. [EnableDisableMenu](https://github.com/derElias/udvide-Client/wiki/EnableDisableMenu)
-1. [Link](https://github.com/derElias/udvide-Client/wiki/Link)
-1. [FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)
