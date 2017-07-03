@@ -1,0 +1,57 @@
+* WIP * WIP * WIP * WIP * WIP *
+
+# HistoryScrollList
+
+`public class HistoryScrollList : MonoBehaviour`  
+
+# Summary
+
+## Fields  
+|Access|Type|Name|Comment|
+|---|---|---|---|
+|public|Transform|contentPanel|A reference to itself|
+|public|SimpleObjectPool|buttonObjectPool|A reference to ButtonObjectPool|
+|public|TextMeshProUGUI|historyText|A reference to HistoryText|
+
+## Methods
+
+|Access|Returns|Method|Comment|
+|---|---|---|---|
+||void|Start()||
+|public|void|[RefreshDisplay()](#refreshdisplay)|calls RemoveButtons() then AddButtons()|
+|private|void|[AddButtons()](#addbuttons)|Adds a button for each [[Target|Target]] in the history|
+|private|void|[RemoveButtons()](#removebuttons)|Deletes all buttons that are in the current scroll view|
+|public|void|[SetText(string text)](#settext)|set the text for the historyText|
+
+# Fields
+
+`public Transform contentPanel`  
+A reference to itself
+
+`public SimpleObjectPool buttonObjectPool`  
+A reference to ButtonObjectPool
+
+`public TextMeshProUGUI historyText`  
+A reference to HistoryText
+
+# Methods
+
+### Start
+`void Start()`  
+Calls RefreshDisplay()
+
+### RefreshDisplay
+`public void RefreshDisplay()`  
+Removes all Buttons from the scroll View and then adds a Button for each Target in the targetHistory.json file
+
+### AddButtons
+`private void AddButtons()`  
+Adds a Button for each target in the history
+
+### RemoveButtons
+`private void RemoveButtons()`  
+Deletes all buttons that are in the current scroll view
+
+### SetText
+`public void SetText(string text)`  
+set the text for the historyText
