@@ -22,7 +22,7 @@
             * [Handle](#handle)
     * [History Scroll View](#history-scroll-view)
       * [Viewport](#viewport)
-        * [History](#historytext)
+        * [HistoryText](#historytext)
       * [Scrollbar Horizontal](#scrollbar-horizontal)
         * [Sliding Area](#sliding-area)
           * [Handle](#handle)
@@ -33,9 +33,9 @@
     * [DeleteConfirmWindow](#deleteconfirmwindow)
       * [Message](#message)
       * [DeleteYesButton](#deleteyesbutton)
-        * [Text](#text)
+        * [YesText](#yestext)
       * [DeleteNoButton](#deletenobutton)
-        * [Text](#text)
+        * [NoText](#notext)
   * [MenuBar](#menubar)
   * [Flashlight](#flashlight)
   * [History](#history)
@@ -104,7 +104,7 @@ Children: none
 Components:  
 Active: false  
 Parent: [Canvas](#canvas)  
-Children: [ButtonPanel](#buttonpanel)  
+Children: [ButtonPanel](#buttonpanel), [History Scroll View](#history-scroll-view), [DeleteHandler](#deletehandler), [DeleteConfirmWindow](#deleteconfirmwindow)  
 
 ### ButtonPanel
 
@@ -118,7 +118,7 @@ Children: [Scroll View](#scroll-view)
 Components:  
 Active: true  
 Parent: [ButtonPanel](#buttonpanel)  
-Children: [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal)  
+Children: [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
 
 ### Viewport
 
@@ -139,20 +139,20 @@ Children: none
 Components:  
 Active: true  
 Parent: [Scroll View](#scroll-view)  
-Children: none  
+Children: [Sliding Area](#sliding-area)  
 
 ### Sliding Area
 
 Components:  
 Active: true  
-Parent: [Scrollbar Horizontal](#scrollbar-horizontal)
+Parent: [Scrollbar Horizontal](#scrollbar-horizontal)  
 Children: none  
 
 ### Handle
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [Sliding Area](#sliding-area)  
 Children: none  
 
 ### Scrollbar Verical
@@ -160,20 +160,20 @@ Children: none
 Components:  
 Active: true  
 Parent: [Scroll View](#scroll-view)  
-Children: none  
+Children: [Sliding Area](#sliding-area)  
 
 ### Sliding Area
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [Scrollbar Vertical](#scrollbar-vertical)  
+Children: [Handle](#handle)  
 
 ### Handle
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [Sliding Area](#sliding-area)  
 Children: none  
 
 ### History Scroll View
@@ -181,62 +181,62 @@ Children: none
 Components:  
 Active: true  
 Parent: none  
-Children: none  
+Children: [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
 
 ### Viewport
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [History Scroll View](#history-scroll-view)    
+Children: [HistoryText](#historytext)    
 
-### History
+### HistoryText
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [Viewport](#viewport)    
 Children: none  
 
 ### Scrollbar Horizontal
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [History Scroll View](#history-scroll-view)    
+Children: [Sliding Area](#sliding-area)  
 
 ### Sliding Area
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [Scrollbar Horizontal](#scrollbar-horizontal)  
+Children: [Handle](#handle)  
 
 ### Handle
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [Sliding Area](#sliding-area)  
 Children: none  
 
 ### Scrollbar Vertical
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [History Scroll View](#history-scroll-view)    
+Children: [Sliding Area](#sliding-area)  
 
 ### Sliding Area
 
 Components:  
 Active: true  
-Parent: none  
-Children: none  
+Parent: [Scrollbar Vertical](#scrollbar-vertical)  
+Children: [Handle](#handle)  
 
 ### Handle
 
 Components:  
 Active: true  
-Parent: none  
+Parent: [Sliding Area](#sliding-area)  
 Children: none  
 
 ### DeleteHandler
@@ -267,7 +267,7 @@ Active: true
 Parent: none  
 Children: none  
 
-### Text
+### YesText
 
 Components:  
 Active: true  
@@ -281,7 +281,7 @@ Active: true
 Parent: none  
 Children: none  
 
-### Text
+### NoText
 
 Components:  
 Active: true  
