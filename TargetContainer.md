@@ -8,7 +8,7 @@ This class is used for the [[Target History|TargetHistory]] and allows to store 
 ### targets
 
 `public List<Target> targets`  
-A list of [[Target|Target]], which will be used by the History
+A list of [[Targets|Target]], which will be used by the History
 
 # Public Constructor  
 
