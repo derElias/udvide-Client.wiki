@@ -2,10 +2,6 @@
 
 ![](http://www.meier-motorsport.ch/images/Work_in_Progress_Header.png)
 
-1. [What Is Udvide?](https://github.com/derElias/udvide-Client/wiki#what-is-udvide-)
-1. [What Problem Does Udvide Solve?](https://github.com/derElias/udvide-Client/wiki#what-problems-does-udvide-solve-)
-1. [How Do I Install It As A Developer?](https://github.com/derElias/udvide-Client/wiki#how-do-i-install-it-as-a-developer)
-1. [Scripting](https://github.com/derElias/udvide-Client/wiki#scripting)
 
 ## What Is Udvide ?
 
