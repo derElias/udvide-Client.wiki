@@ -3,16 +3,16 @@
 # LoadContentButton
 
 `public class LoadContentButton : MonoBehaviour`  
-This Script is used for the LoadContentButton. It allows to set the the text of a specific Target in the history Text
+This Script is used for the LoadContentButton. It allows to set the the text of a specific [[Target|Target]] in the history Text
 
 # Summary
 
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|button|The Button itself|
-|public|[Text](https://docs.unity3d.com/ScriptReference/UI.Text.html)|nameLabel|The text on the Button|
-|private|Target|target|The Target the Button was made for|
+|public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|button|The button itself|
+|public|[Text](https://docs.unity3d.com/ScriptReference/UI.Text.html)|nameLabel|The text on the button|
+|private|[[Target|Target]]|target|The Target the button was made for|
 |private|HistoryScrollList|scrollList|The parent gameobject|
 
 ## Methods
@@ -20,43 +20,43 @@ This Script is used for the LoadContentButton. It allows to set the the text of 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
 ||void|[Start()](#start)|Calls HandleClick(), when the button gets clicked|
-|public|void|[HandleClick()](#handleclick)|Puts the Text from target in the history text field|
+|public|void|[HandleClick()](#handleclick)|Puts the text from target in the history text field|
 |public|void|[Setup(Target currentTarget, HistoryScrollList currentScrollList)](#setup)|Sets the values for the fields|
 
 # Fields
 
 ### button
-`public [Button](https://docs.unity3d.com/ScriptReference/UI.Button.html) button`
+`public Button button`  
 The button gameobject for this class
 
 ### nameLabel
-`public [Text](https://docs.unity3d.com/ScriptReference/UI.Text.html) nameLabel`
+`public Text nameLabel`  
 The text that gets displayed on the Button
 
 ### target
-`private Target target`
-The Target the Button was made for
+`private Target target`  
+The [[Target|Target]] the Button was made for
 
 ### scrollList
-`private HistoryScrollList scrollList`
+`private HistoryScrollList scrollList`  
 A reference to the HistoryScrollList, which will contains all LoadContentButtons
 
 # Methods
 
 ### Start
-`void Start()`
+`void Start()`  
 See [MonoBehaviour.Start](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Start.html?_ga=2.106201923.1728625481.1499078942-403040647.1490457354)  
 Adds a Listener to button, so whenever the button gets clicked call [HandleClick()](#handleclick)
 
 ### HandleClick
-`public void HandleClick()`
+`public void HandleClick()`  
 Puts the Text from target in the history text field
 
 ### Setup
-`public void Setup(Target currentTarget, HistoryScrollList currentScrollList)`
+`public void Setup(Target currentTarget, HistoryScrollList currentScrollList)`  
 Sets the values for the fields
 
 |Parameters||
 |---|---|
-|currentTarget|Target: The Target|
+|currentTarget|[[Target|Target]]: The [[Target|Target]]|
 |currentScrollList|HistoryScrollList: A reference to the HistoryScrollList, the parent gameobject|
