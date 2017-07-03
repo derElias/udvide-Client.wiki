@@ -3,6 +3,7 @@ at University of Applied Sciences <br />
 Würzburg-Schweinfurt
 
 Navigation goes her:  
+* [Home](https://github.com/derElias/udvide-Client/wiki)
 * [Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
 * [Scripting]()
 * *  [Assets](https://github.com/derElias/udvide-Client/wiki/Assets)
