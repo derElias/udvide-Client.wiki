@@ -52,331 +52,331 @@
 * [ButtonObjectPool](#buttonobjectpool)
 * [LeanTouch](#leantouch)
 
-### ARCamera
+## ARCamera
 
-Components:  
-Active: true  
-Parent: none  
-Children: [Camera](#camera)  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** [Camera](#camera)  
 
-### Camera
+## Camera
 
-Components:  
-Active: true  
-Parent: [ARCamera](#arcamera)  
-Children: [BackgroundPlane](#backgroundplane)  
+**Components:**  
+**Active:** true  
+**Parent:** [ARCamera](#arcamera)  
+**Children:** [BackgroundPlane](#backgroundplane)  
 
-### BackgroundPlane
+## BackgroundPlane
 
-Components:  
-Active: true  
-Parent: [Camera](#camera)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Camera](#camera)  
+**Children:** none  
 
-### Canvas
+## Canvas
 
-Components:  
-Active: true  
-Parent: none  
-Children: [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
 
-### MenuPanel
+## MenuPanel
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: [FHWS](#fhws), [Facebook](#facebook)  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** [FHWS](#fhws), [Facebook](#facebook)  
 
-### FHWS
+## FHWS
 
-Components:  
-Active: true  
-Parent: [MenuPanel](#menupanel)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [MenuPanel](#menupanel)  
+**Children:** none  
 
-### Facebook
+## Facebook
 
-Components:  
-Active: true  
-Parent: [MenuPanel](#menupanel)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [MenuPanel](#menupanel)  
+**Children:** none  
 
-### HistoryPanel
+## HistoryPanel
 
-Components:  
-Active: false  
-Parent: [Canvas](#canvas)  
-Children: [ButtonPanel](#buttonpanel), [History Scroll View](#history-scroll-view), [DeleteHandler](#deletehandler), [DeleteConfirmWindow](#deleteconfirmwindow)  
+**Components:**  
+**Active:** false  
+**Parent:** [Canvas](#canvas)  
+**Children:** [ButtonPanel](#buttonpanel), [History Scroll View](#history-scroll-view), [DeleteHandler](#deletehandler), [DeleteConfirmWindow](#deleteconfirmwindow)  
 
-### ButtonPanel
+## ButtonPanel
 
-Components:  
-Active: true  
-Parent: [HistoryPanel](#historypanel)  
-Children: [Scroll View](#scroll-view)  
+**Components:**  
+**Active:** true  
+**Parent:** [HistoryPanel](#historypanel)  
+**Children:** [Scroll View](#scroll-view)  
 
-### Scroll View
+## Scroll View
 
-Components:  
-Active: true  
-Parent: [ButtonPanel](#buttonpanel)  
-Children: [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
+**Components:**  
+**Active:** true  
+**Parent:** [ButtonPanel](#buttonpanel)  
+**Children:** [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
 
-### Viewport
+## Viewport
 
-Components:  
-Active: true  
-Parent: [Scroll View](#scroll-view)  
-Children: [Content](#content)  
+**Components:**  
+**Active:** true  
+**Parent:** [Scroll View](#scroll-view)  
+**Children:** [Content](#content)  
 
-### Content
+## Content
 
-Components:  
-Active: true  
-Parent: [Viewport](#viewport)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Viewport](#viewport)  
+**Children:** none  
 
-### Scrollbar Horizontal
+## Scrollbar Horizontal
 
-Components:  
-Active: true  
-Parent: [Scroll View](#scroll-view)  
-Children: [Sliding Area](#sliding-area)  
+**Components:**  
+**Active:** true  
+**Parent:** [Scroll View](#scroll-view)  
+**Children:** [Sliding Area](#sliding-area)  
 
-### Sliding Area
+## Sliding Area
 
-Components:  
-Active: true  
-Parent: [Scrollbar Horizontal](#scrollbar-horizontal)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Scrollbar Horizontal](#scrollbar-horizontal)  
+**Children:** none  
 
-### Handle
+## Handle
 
-Components:  
-Active: true  
-Parent: [Sliding Area](#sliding-area)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Sliding Area](#sliding-area)  
+**Children:** none  
 
-### Scrollbar Verical
+## Scrollbar Verical
 
-Components:  
-Active: true  
-Parent: [Scroll View](#scroll-view)  
-Children: [Sliding Area](#sliding-area)  
+**Components:**  
+**Active:** true  
+**Parent:** [Scroll View](#scroll-view)  
+**Children:** [Sliding Area](#sliding-area)  
 
-### Sliding Area
+## Sliding Area
 
-Components:  
-Active: true  
-Parent: [Scrollbar Vertical](#scrollbar-vertical)  
-Children: [Handle](#handle)  
+**Components:**  
+**Active:** true  
+**Parent:** [Scrollbar Vertical](#scrollbar-vertical)  
+**Children:** [Handle](#handle)  
 
-### Handle
+## Handle
 
-Components:  
-Active: true  
-Parent: [Sliding Area](#sliding-area)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Sliding Area](#sliding-area)  
+**Children:** none  
 
-### History Scroll View
+## History Scroll View
 
-Components:  
-Active: true  
-Parent: none  
-Children: [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
 
-### Viewport
+## Viewport
 
-Components:  
-Active: true  
-Parent: [History Scroll View](#history-scroll-view)    
-Children: [HistoryText](#historytext)    
+**Components:**  
+**Active:** true  
+**Parent:** [History Scroll View](#history-scroll-view)    
+**Children:** [HistoryText](#historytext)    
 
-### HistoryText
+## HistoryText
 
-Components:  
-Active: true  
-Parent: [Viewport](#viewport)    
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Viewport](#viewport)    
+**Children:** none  
 
-### Scrollbar Horizontal
+## Scrollbar Horizontal
 
-Components:  
-Active: true  
-Parent: [History Scroll View](#history-scroll-view)    
-Children: [Sliding Area](#sliding-area)  
+**Components:**  
+**Active:** true  
+**Parent:** [History Scroll View](#history-scroll-view)    
+**Children:** [Sliding Area](#sliding-area)  
 
-### Sliding Area
+## Sliding Area
 
-Components:  
-Active: true  
-Parent: [Scrollbar Horizontal](#scrollbar-horizontal)  
-Children: [Handle](#handle)  
+**Components:**  
+**Active:** true  
+**Parent:** [Scrollbar Horizontal](#scrollbar-horizontal)  
+**Children:** [Handle](#handle)  
 
-### Handle
+## Handle
 
-Components:  
-Active: true  
-Parent: [Sliding Area](#sliding-area)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Sliding Area](#sliding-area)  
+**Children:** none  
 
-### Scrollbar Vertical
+## Scrollbar Vertical
 
-Components:  
-Active: true  
-Parent: [History Scroll View](#history-scroll-view)    
-Children: [Sliding Area](#sliding-area)  
+**Components:**  
+**Active:** true  
+**Parent:** [History Scroll View](#history-scroll-view)    
+**Children:** [Sliding Area](#sliding-area)  
 
-### Sliding Area
+## Sliding Area
 
-Components:  
-Active: true  
-Parent: [Scrollbar Vertical](#scrollbar-vertical)  
-Children: [Handle](#handle)  
+**Components:**  
+**Active:** true  
+**Parent:** [Scrollbar Vertical](#scrollbar-vertical)  
+**Children:** [Handle](#handle)  
 
-### Handle
+## Handle
 
-Components:  
-Active: true  
-Parent: [Sliding Area](#sliding-area)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Sliding Area](#sliding-area)  
+**Children:** none  
 
-### DeleteHandler
+## DeleteHandler
 
-Components:  
-Active: true  
-Parent: [HistoryPanel](#historypanel)  
-Children: none    
+**Components:**  
+**Active:** true  
+**Parent:** [HistoryPanel](#historypanel)  
+**Children:** none    
 
-### DeleteConfirmWindow
+## DeleteConfirmWindow
 
-Components:  
-Active: false  
-Parent: [HistoryPanel](#historypanel)  
-Children: [Message](#message), [DeleteYesButton](#deleteyesbutton), [DeleteNoButton](#deletenobutton)    
+**Components:**  
+**Active:** false  
+**Parent:** [HistoryPanel](#historypanel)  
+**Children:** [Message](#message), [DeleteYesButton](#deleteyesbutton), [DeleteNoButton](#deletenobutton)    
 
-### Message
+## Message
 
-Components:  
-Active: true  
-Parent: [DeleteConfirmWindow](#deleteconfirmwindow)    
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
+**Children:** none  
 
-### DeleteYesButton
+## DeleteYesButton
 
-Components:  
-Active: true  
-Parent: [DeleteConfirmWindow](#deleteconfirmwindow)    
-Children: [YesText](#yestext)  
+**Components:**  
+**Active:** true  
+**Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
+**Children:** [YesText](#yestext)  
 
-### YesText
+## YesText
 
-Components:  
-Active: true  
-Parent: [DeleteYesButton](#deleteyesbutton)    
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [DeleteYesButton](#deleteyesbutton)    
+**Children:** none  
 
-### DeleteNoButton
+## DeleteNoButton
 
-Components:  
-Active: true  
-Parent: [DeleteConfirmWindow](#deleteconfirmwindow)    
-Children: [NoText](#notext)  
+**Components:**  
+**Active:** true  
+**Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
+**Children:** [NoText](#notext)  
 
-### NoText
+## NoText
 
-Components:  
-Active: true  
-Parent: [DeleteNoButton](#deletenobutton)    
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [DeleteNoButton](#deletenobutton)    
+**Children:** none  
 
-### MenuBar
+## MenuBar
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** none  
 
-### Flashlight
+## Flashlight
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** none  
 
-### History
+## History
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** none  
 
-### EnableDisableMenu
+## EnableDisableMenu
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** none  
 
-### Menu
+## Menu
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** none  
 
-### EnableDisableHistory
+## EnableDisableHistory
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** none  
 
-### StatusUpdate
+## StatusUpdate
 
-Components:  
-Active: true  
-Parent: [Canvas](#canvas)  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [Canvas](#canvas)  
+**Children:** none  
 
-### EventSystem
+## EventSystem
 
-Components:  
-Active: true  
-Parent: none  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** none  
 
-### CloudRecognition
+## CloudRecognition
 
-Components:  
-Active: true  
-Parent: none  
-Children: [ImageTarget](#imagetarget)  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** [ImageTarget](#imagetarget)  
 
-### ImageTarget
+## ImageTarget
 
-Components:  
-Active: true  
-Parent: [CloudRecognition](#cloudrecognition)    
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** [CloudRecognition](#cloudrecognition)    
+**Children:** none  
 
-### LastTarget
+## LastTarget
 
-Components:  
-Active: true  
-Parent: none  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** none  
 
-### ButtonObjectPool
+## ButtonObjectPool
 
-Components:  
-Active: true  
-Parent: none  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** none  
 
-### LeanTouch
+## LeanTouch
 
-Components:  
-Active: true  
-Parent: none  
-Children: none  
+**Components:**  
+**Active:** true  
+**Parent:** none  
+**Children:** none  
