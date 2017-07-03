@@ -16,3 +16,32 @@ Use the [Vuforia SDK](https://developer.vuforia.com/downloads/sdk) to build Andr
 # JsonUtility
 
 Utility functions for working with [JSON data](https://docs.unity3d.com/ScriptReference/JsonUtility.html).
+
+# FrameWork
+
+### Vuforia
+
+**Pro**
+
+1. Compatibility
+1. Functions
+1. Many Developers
+1. Designed by Qualcomm
+1. Performance
+
+**Contra**
+
+1. Pricing
+
+### ARToolKit
+
+**Pro**
+
+1. OpenSource
+1. Pricing
+
+**Contra**
+
+1. Compatibility
+1. Resolution Problems
+1. Performance
