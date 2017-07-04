@@ -62,4 +62,4 @@ Because of the short Development time and the functions, that are already implem
 
 ---
 
-[<div align="left">Go To: AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)
+[<div align="right">Go To: AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)
