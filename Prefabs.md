@@ -5,7 +5,7 @@ The
 
 # LoadContentButton
 
-Hirarchy:  
+### Gameobject Hirarchy:  
 
 * [LoadContentButton](#loadcontentbutton)
   * [Text](#text)
@@ -14,7 +14,7 @@ Hirarchy:
 
 ## LoadContentButton
 
-The button that allows to display the text of a specific Target in [[historyText|AR Scene#historyText]]
+The button that allows to display the text of a specific target in [[historyText|AR Scene#historyText]]
 
 **Relevant Components:** [[LoadContentButton|LoadContentButton]]  
 **Active:** true  
@@ -23,12 +23,16 @@ The button that allows to display the text of a specific Target in [[historyText
 
 ## Text
 
+The text on [LoadContentButton](#loadcontentbutton). Shows the name of the target
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [LoadContentButton](#loadcontentbutton)  
 **Children:** none  
 
 ## DeleteButton
+
+Is a button on [LoadContentButton](#loadcontentbutton), that opens a window ([[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]) when pushed
 
 **Relevant Components:** [[DeleteButton|DeleteButton]]  
 **Active:** true  
