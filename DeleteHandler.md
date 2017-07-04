@@ -1,3 +1,7 @@
+[<div align="left">Back To: DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton)
+
+---
+
 * WIP * WIP * WIP * WIP * WIP *
 
 # DeleteHandler
@@ -41,3 +45,7 @@ Removes all Buttons from the scroll View and then adds a Button for each Target 
 ### AddButtons
 `private void AddButtons()`  
 Adds a Button for each target in the history
+
+---
+
+[<div align="right">Go To: HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)
