@@ -5,11 +5,10 @@
 # AR Scene
 
 The AR Scene is the only scene that is used in Udvide and provides everthing that is needed
-The gameobject hirarchy of the scene
 
 # Object Hirarchy
 
-The gameobject hirarchy of the scene
+The GameObject hirarchy of the scene
 
 * [ARCamera](#arcamera)
   * [Camera](#camera)
