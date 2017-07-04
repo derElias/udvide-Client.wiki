@@ -18,8 +18,8 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-|public|void|HandleClick()|sets the targetName for [delteHandler](#deletehandler)|
-||void|Start()|set a listener for (deleteButton)[#deletebutton]|
+|public|void|HandleClick()|sets the targetName for [deleteHandler](#deletehandler)|
+||void|Start()|set a listener for [deleteButton](#deletebutton)|
 
 # Fields
 
@@ -29,7 +29,7 @@ the Delete Button itself
 
 ### loadContentButton
 `public LoadContentButton loadContentButton`  
-loadContentButton|the parent button
+the parent button
 
 ### deleteHandler
 `private DeleteHandler deleteHandler`  
@@ -43,4 +43,4 @@ Takes the target name from [loadContentButton](#loadcontentbutton).nameLabel to 
 
 ### Start
 `void Start()`  
-adds a listener to the (deleteButton)[#deletebutton] that calls [HandleClick()](#handleclick) whenerver the button gets pushed
+adds a listener to the [deleteButton](#deletebutton) that calls [HandleClick()](#handleclick) whenerver the button gets pushed
