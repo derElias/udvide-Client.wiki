@@ -4,7 +4,7 @@ Würzburg-Schweinfurt
   
 * [[Home|Home]]
 * [[Installation Guide|Installation Guide]]
-* [[Scripting|]]
+* Scripting
   * [[Assets|Assets]]
   * [[AR Scene|AR Scene]]
   * Udvide Scripts
