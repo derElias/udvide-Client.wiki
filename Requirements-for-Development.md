@@ -2,7 +2,7 @@
 
 ---
 
-To beeing part of the Udvide development a programmer should have previous knowledge in the following technologies:
+ To beeing part of the Udvide development a programmer should have previous knowledge in the following technologies:
 
 ### 1. C# at an intermediate level <br />
 C# is a multi-paradigm programming language encompassing strong typing, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines
