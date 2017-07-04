@@ -2,7 +2,7 @@
 
 `public class ImportLastTarget : MonoBehaviour`  
 Script to load the text from the most recently scanned Target to [[HistoryText|AR Scene#historytext]]  
-Component of: [[LastTarget|LastTarget]]  
+Component of: [[LastTarget|AR Scene#lasttarget]]  
 [Sourcecode]()
 
 # Fields
