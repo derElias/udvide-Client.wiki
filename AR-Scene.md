@@ -203,6 +203,8 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## HistoryText
 
+The textfield in the history menu that displays the text of a target
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [Viewport](#viewport)    
