@@ -60,6 +60,7 @@ The gameobject hirarchy of the scene
 Prefab provided by the Vuforia Framework to ...
 
 **Relevant Components:** [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)
+
 **Active:** true  
 **Parent:** none  
 **Children:** [Camera](#camera)  
@@ -80,7 +81,7 @@ Prefab provided by the Vuforia Framework to ...
 
 ## Canvas
 
-**Relevant Components:** [[FlashlightButton|FlashlightButton]], [[Link|Link]]  
+**Relevant Components:** [[FlashlightButton|FlashlightButton]], [[Link|Link]]
 **Active:** true  
 **Parent:** none  
 **Children:** [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
