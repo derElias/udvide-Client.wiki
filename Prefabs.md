@@ -1,9 +1,11 @@
 # Prefabs
 
-[What is a Prefab](https://docs.unity3d.com/Manual/Prefabs.html)
-The 
+[What is a Prefab?](https://docs.unity3d.com/Manual/Prefabs.html)  
+Right now there is only one prefab we created for this project.
 
 # LoadContentButton
+
+A LoadContentButton will be created for each target in the targetHhistory.json file. The buttons will be a child of [[Content|AR Scene#content].
 
 ### Gameobject Hirarchy:  
 
