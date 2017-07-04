@@ -12,7 +12,7 @@ Is a component of the gameobject [[DeleteButton|Prefabs#deletebutton]]
 |---|---|---|---|
 |public|Button|deleteButton|An Object of Button (script)|
 |public|LoadContentButton|loadContentButton|An object of [[LoadContentButton|LoadContentButton]]|
-|private|DeleteHandler|deleteHandler|An object of [[DeleteHandler|DeleteHander]]|
+|private|DeleteHandler|deleteHandler|An object of [[DeleteHandler|Prefab#deletehander]]|
 
 ## Methods
 
