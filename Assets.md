@@ -1,3 +1,7 @@
+[<div align="left">Back To: Scripting](https://github.com/derElias/udvide-Client/wiki/Scripting)
+
+---
+
 # Vuforia SDK
 
 Use the [Vuforia SDK](https://developer.vuforia.com/downloads/sdk) to build Android, iOS, and UWP applications for mobile devices and digital eyewear. Apps can be built with Android Studio, XCode, Visual Studio, and Unity.
@@ -55,3 +59,7 @@ affordable Framework ("ARToolKit") ?
 ### Decision
 
 Because of the short Development time and the functions, that are already implemented in Vuforia we decided to use it.
+
+---
+
+[<div align="left">Go To: AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)
