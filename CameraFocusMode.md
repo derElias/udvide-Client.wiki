@@ -1,3 +1,7 @@
+[<div align="left">Back To: AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)
+
+---
+
 # CameraFocusMode
 
 `public class CameraFocusMode`
@@ -18,3 +22,7 @@ If vuforia is getting started, the `CameraDevice.FocusMode` ist changing to the 
 `void OnPaused(bool paused)`
 If vuforia is getting paused and started again, the `CameraDevice.FocusMode` ist changing to the selected FocusMode.
 
+
+---
+
+[<div align="right">Go To: EnableDisableMenu](https://github.com/derElias/udvide-Client/wiki/EnableDisableMenu)
