@@ -13,7 +13,7 @@ Würzburg-Schweinfurt
     * [[Link|Link]]
     * [[FlashlightButton|FlashlightButton]]
     * [[SimpleCloudHandler|SimpleCloudHandler]]
-    * History Scripts
+  * History Scripts
       * [[DeleteButton|DeleteButton]]
       * [[DeleteHandler|DeleteHandler]]
       * [[HistoryScrollList|HistoryScrollList]]
