@@ -1,4 +1,4 @@
-* WIP * WIP * WIP * WIP * WIP *
+[<div align="left">Back To: DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton) 
 
 # DeleteHandler
 
@@ -47,3 +47,4 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 ### 
 ``  
 
+[<div align="right">Go To: HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)
