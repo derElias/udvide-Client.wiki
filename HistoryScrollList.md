@@ -26,12 +26,15 @@ The scroll view that handles the [[LoadContentButtons|LoadContentButton]] for th
 
 # Fields
 
+### contentPanel
 `public Transform contentPanel`  
 A reference to itself
 
+### buttonObjectPool
 `public SimpleObjectPool buttonObjectPool`  
 A reference to ButtonObjectPool
 
+### historyText
 `public TextMeshProUGUI historyText`  
 A reference to HistoryText
 
