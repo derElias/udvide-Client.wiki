@@ -24,25 +24,25 @@ We decided to split our project in three sections:
  * [App Section](https://github.com/derElias/udvide-Client/wiki)
 
 # Table Of Contents
-1. [Home](https://github.com/derElias/udvide-Client/wiki)
-1. [Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
-1. [Scripting]
-1. [Assets](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
-1. [AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)
-1. [Udvide Scripts]
-1. [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)
-1. [EnableDisableMenu](https://github.com/derElias/udvide-Client/wiki/EnableDisableMenu)
-1. [Link](https://github.com/derElias/udvide-Client/wiki/Link)
-1. [FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)
-1. [SimpleCloudHandler](https://github.com/derElias/udvide-Client/wiki/SimpleCloudHandler)
-1. [HistoryScripts]
-1. [DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton)
-1. [DeleteHandler](https://github.com/derElias/udvide-Client/wiki/DeleteHandler)
-1. [HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)
-1. [ImportLastTarget](https://github.com/derElias/udvide-Client/wiki/ImportLastTarget)
-1. [LoadContentButton](https://github.com/derElias/udvide-Client/wiki/LoadContentButton)
-1. [SimpleObjectPool](https://github.com/derElias/udvide-Client/wiki/SimpleObjectPool)
-1. [Target](https://github.com/derElias/udvide-Client/wiki/Target)
-1. [TargetContainer](https://github.com/derElias/udvide-Client/wiki/TargetContainer)
-1. [TargetHistory](https://github.com/derElias/udvide-Client/wiki/TargetHistory)
-1. [Prefabs](https://github.com/derElias/udvide-Client/wiki/Prefabs)
+1. [Home](https://github.com/derElias/udvide-Client/wiki)   
+2. [Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)   
+3. [Scripting]   
+3.1 [Assets](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)   
+3.2 [AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)   
+3.3 [Udvide Scripts]   
+3.3.1 [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)   
+3.3.2 [EnableDisableMenu](https://github.com/derElias/udvide-Client/wiki/EnableDisableMenu)   
+3.3.3 [Link](https://github.com/derElias/udvide-Client/wiki/Link)   
+3.3.4 [FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)   
+3.3.5 [SimpleCloudHandler](https://github.com/derElias/udvide-Client/wiki/SimpleCloudHandler)   
+3.4 [HistoryScripts]   
+3.4.1 [DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton)   
+3.4.2 [DeleteHandler](https://github.com/derElias/udvide-Client/wiki/DeleteHandler)   
+3.4.3 [HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)   
+3.4.4 [ImportLastTarget](https://github.com/derElias/udvide-Client/wiki/ImportLastTarget)   
+3.4.5 [LoadContentButton](https://github.com/derElias/udvide-Client/wiki/LoadContentButton)   
+3.4.6 [SimpleObjectPool](https://github.com/derElias/udvide-Client/wiki/SimpleObjectPool)   
+3.4.7 [Target](https://github.com/derElias/udvide-Client/wiki/Target)   
+3.4.8 [TargetContainer](https://github.com/derElias/udvide-Client/wiki/TargetContainer)   
+3.4.9 [TargetHistory](https://github.com/derElias/udvide-Client/wiki/TargetHistory)   
+3.5 [Prefabs](https://github.com/derElias/udvide-Client/wiki/Prefabs)     
