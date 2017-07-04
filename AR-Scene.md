@@ -1,4 +1,4 @@
-[<div align="left">Go To: Assets](https://github.com/derElias/udvide-Client/wiki/Assets)
+[<div align="left">Back To: Assets](https://github.com/derElias/udvide-Client/wiki/Assets)
 
 ---
 
