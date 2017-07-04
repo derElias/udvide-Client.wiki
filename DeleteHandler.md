@@ -1,9 +1,6 @@
-[<div align="left">Back To: DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton)
+[<div align="left">Back To: DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton)   
 
 ---
-
-
-* WIP * WIP * WIP * WIP * WIP *
 
 # DeleteHandler
 
