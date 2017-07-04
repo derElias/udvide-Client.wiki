@@ -1,3 +1,7 @@
+[<div align="left">Back To: EnableDisableMenu](https://github.com/derElias/udvide-Client/wiki/EnableDisableMenu)
+
+---
+
 # Link
 
 `public class Link`
@@ -29,3 +33,7 @@ Opens the FHWS Website in a Browser.
 `void OpenFacebook()`
 
 Opens Facebook if App installed in the App, else in a Browser.
+
+---
+
+[<div align="right">Go To: FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)
