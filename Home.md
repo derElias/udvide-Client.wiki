@@ -27,5 +27,5 @@ We decided to split our project in three sections:
 1. [Home](https://github.com/derElias/udvide-Client/wiki)   
 2. [Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)   
 3. [Scripting](https://github.com/derElias/udvide-Client/wiki/Scripting)   
- 
+---
 [<div align="right">Go To: Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
