@@ -1,12 +1,12 @@
 1. [Assets](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)   
 2. [AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)   
-3. [Udvide Scripts]      
+3. Udvide Scripts      
 3.1 [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)   
 3.2 [EnableDisableMenu](https://github.com/derElias/udvide-Client/wiki/EnableDisableMenu)   
 3.3 [Link](https://github.com/derElias/udvide-Client/wiki/Link)   
 3.4 [FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)   
 3.5 [SimpleCloudHandler](https://github.com/derElias/udvide-Client/wiki/SimpleCloudHandler)   
-4. [HistoryScripts]   
+4. HistoryScripts  
 4.1 [DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton)   
 4.2 [DeleteHandler](https://github.com/derElias/udvide-Client/wiki/DeleteHandler)   
 4.3 [HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)   
