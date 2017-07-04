@@ -1,43 +1,18 @@
-* WIP * WIP * WIP * WIP * WIP *
-
 # ImportLastTarget
 
 `public class ImportLastTarget : MonoBehaviour`  
-
-
-# Summary
-
-## Fields  
-|Access|Type|Name|Comment|
-|---|---|---|---|
-|||||
-|||||
-
-## Methods
-
-|Access|Returns|Method|Comment|
-|---|---|---|---|
-|||||
-|||||
+Script to load the text from the most recently scanned Target to [[HistoryText|AR Scene#historytext]]  
+Component of: [[LastTarget|LastTarget]]  
+[Sourcecode]()
 
 # Fields
 
-###
-``  
-
-###
-``  
-
+### historyText
+`public GameObject historyText`  
+The GameObject [[HistoryText|AR Scene#historytext]], that displays the text of a Target in the history menu
 
 # Methods
 
-### 
-``  
-
-
-### 
-``  
-
-### 
-``  
-
+### GetLastTarget()
+`public void GetLastTarget()`  
+Takes the most recently scanned Target from the target history and puts its text in [[HistoryText|AR Scene#historytext]]. Sets Text to "History is empty", if the history is empty
