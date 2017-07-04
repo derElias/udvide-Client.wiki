@@ -80,7 +80,7 @@ Prefab provided by the Vuforia Framework to ...
 
 ## Canvas
 
-**Relevant Components:** [[Flashlight|Flashlight]], [[Link|Link]]  
+**Relevant Components:** [[FlashlightButton|FlashlightButton]], [[Link|Link]]  
 **Active:** true  
 **Parent:** none  
 **Children:** [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
