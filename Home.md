@@ -25,7 +25,8 @@ We decided to split our project in three sections:
 
 # Table Of Contents
 1. [Home](https://github.com/derElias/udvide-Client/wiki)   
-2. [Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)   
-3. [Scripting](https://github.com/derElias/udvide-Client/wiki/Scripting)   
+2. [Requirements For Development](https://github.com/derElias/udvide-Client/wiki/Requirements-for-Development)
+3. [Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)   
+4. [Scripting](https://github.com/derElias/udvide-Client/wiki/Scripting)   
 ---
 [<div align="right">Go To: Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
