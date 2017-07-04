@@ -1,3 +1,7 @@
+[<div align="left">Back To: SimpleCloudHandler](https://github.com/derElias/udvide-Client/wiki/SimpleCloudHandler)
+
+---
+
 # DeleteButton
 
 `public class DeleteButton : MonoBehaviour`  
@@ -44,3 +48,7 @@ Takes the target name from [loadContentButton](#loadcontentbutton).nameLabel to 
 ### Start
 `void Start()`  
 adds a listener to the [deleteButton](#deletebutton) that calls [HandleClick()](#handleclick) whenerver the button gets pushed
+
+---
+
+[<div align="left">Go To: DeleteHandler](https://github.com/derElias/udvide-Client/wiki/DeleteHandler)
