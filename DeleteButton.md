@@ -1,7 +1,7 @@
 # DeleteButton
 
 `public class DeleteButton : MonoBehaviour`  
-
+Script for a UIButton to start the deleting process of a Target
 Component of [[DeleteButton|Prefabs#deletebutton]]  
 [Sourcecode]()
 
