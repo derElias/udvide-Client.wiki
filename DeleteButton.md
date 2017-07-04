@@ -1,43 +1,43 @@
-* WIP * WIP * WIP * WIP * WIP *
-
 # DeleteButton
 
 `public class DeleteButton : MonoBehaviour`  
-Is a component of the gameobject [[DeleteButton|Prefabs#deletebutton]]
+
+Component of [[DeleteButton|Prefabs#deletebutton]]  
+[Sourcecode]()
 
 # Summary
 
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Button|deleteButton|An object of Button (script)|
-|public|LoadContentButton|loadContentButton|An object of [[LoadContentButton|LoadContentButton]]|
-|private|DeleteHandler|deleteHandler|An object of [[DeleteHandler|Prefab#deletehandler]]|
+|public|Button|deleteButton|the Delete Button itself|
+|public|[[LoadContentButton|LoadContentButton]]|loadContentButton|the parent button|
+|private|[[DeleteHandler|Prefabs#deletehandler]]|deleteHandler|An object of [[DeleteHandler|Prefabs#deletehandler]]|
 
 ## Methods
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-||void|Start()||
-|public|void|HandleClick()||
+|public|void|HandleClick()|sets the targetName for [delteHandler](#deletehandler)|
+||void|Start()|set a listener for (deleteButton)[#deletebutton]|
 
 # Fields
 
 `public Button deleteButton`  
-An Object of Button (script)
+the Delete Button itself
 
 `public LoadContentButton loadContentButton`  
-An object of [[LoadContentButton|LoadContentButton]
+loadContentButton|the parent button
 
 `private DeleteHandler deleteHandler`  
-An object of [[DeleteHandler|DeleteHander]]
+An object of [[DeleteHandler|Prefabs#deletehandler]]
 
 # Methods
 
-### Start
-`void Start()`  
-
-adds a listener to the button that calls [HandleClick()](#handleclick) whenerver the button gets pushed
-
 ### HandleClick
 `public void HandleClick()`
+Takes the target name from [loadContentButton](#loadcontentbutton).nameLabel to set the [[targetName|DeleteHandler#targetname]] for [delteHandler](#deletehandler)
+
+### Start
+`void Start()`  
+adds a listener to the (deleteButton)[#deletebutton] that calls [HandleClick()](#handleclick) whenerver the button gets pushed
