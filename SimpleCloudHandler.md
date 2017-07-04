@@ -5,7 +5,7 @@
 # SimpleCloudHandler   
 `public class SimpleCloudHandler`
 
-SimpleCloudHandler is a by Vuforia defined class, to allow handling the Cloudrecognition.
+SimpleCloudHandler is a by Vuforia defined class, to allow handling the Cloud Recognition.
 
 # Public Fields
 
