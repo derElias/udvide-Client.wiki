@@ -19,9 +19,9 @@ In the next second a window pops up with an informative video.
 
 We decided to split our project in three sections:
 
- * [Customer Section](https://github.com/derElias/udvide-Organisation/wiki)
- * [Architecture Section](https://github.com/derElias/udvide-Server/wiki)
- * [Development Section](https://github.com/derElias/udvide-Client/wiki)
+ * [Organisational Section](https://github.com/derElias/udvide-Organisation/wiki)
+ * [Webserver Section](https://github.com/derElias/udvide-Server/wiki)
+ * [App Section](https://github.com/derElias/udvide-Client/wiki)
 
 
 
