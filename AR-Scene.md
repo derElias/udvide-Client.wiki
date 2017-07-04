@@ -108,6 +108,8 @@ Prefab provided by the Vuforia Framework to ...
 
 ## HistoryPanel
 
+The menu for the History
+
 **Relevant Components:**  
 **Active:** false  
 **Parent:** [Canvas](#canvas)  
@@ -371,7 +373,7 @@ A textbox that is right now only used to tell the user when he has no internet c
 
 Prefab provided by the Vuforia Framework to ...
 
-**Relevant Components:** [[SimpleCloudRecognition|SimpleCloudRecognition]]  
+**Relevant Components:** [[SimpleCloudHandler|SimpleCloudHandler]]  
 **Active:** true  
 **Parent:** none  
 **Children:** [ImageTarget](#imagetarget)  
@@ -385,7 +387,7 @@ Prefab provided by the Vuforia Framework to ...
 
 ## LastTarget
 
-**Relevant Components:** [[ImportLastTarget|ImportLastTarget]] 
+**Relevant Components:** [[ImportLastTarget|ImportLastTarget]]  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
