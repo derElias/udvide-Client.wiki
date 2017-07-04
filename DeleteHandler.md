@@ -12,39 +12,68 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|GameObject|deleteConfirmWindow||
-|public|Text|message|The text in [[|AR Scene#message]]|
+|public|GameObject|deleteConfirmWindow|The GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]|
+|public|Text|message|The text shown by [[Message|AR Scene#message]]|
 |public|HistoryScrollList|scrollList||
-|private|string|targetName||
+|private|string|targetName|The name of the Target that should get deleted|
 
 ## Methods
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-|public|void|DeleteYes()||
-|public|void|DeleteNo()||
-|public|void|Setup(string targetName)||	
+|void|Update()|Close the DeleteConfirmWindow, when it was not clicked|
+|private|bool|ClickedWindowOrChild()|checks if the last click was on the DeleteConfirmWindow|
+|public|void|DeleteYes()|Delete the Target|
+|public|void|DeleteNo()|close the DeleteConfirmWindow|
+|public|void|Setup(string targetName)|Setup the DeleteHandler|	
 
 # Fields
 
-###
-``  
-
-###
-``  
+### deleteConfirmWindow
+`public GameObject deleteConfirmWindow`  
 
 
+### message
+`public Text message`  
+
+
+### scrollList
+`public HistoryScrollList scrollList`  
+
+
+### targetName
+`private string targetName`  
+	
+	
+	
 # Methods
 
-### 
-``  
+### Update
+`void Update()`
+Checks where the user clicked last. Closes the DeleteConfirmWindow if the click was not on the window, its children objects or the DelteButton that calls the window  
 
+### ClickedWindowOrChild
+`private bool ClickedWindowOrChild()`
+Returns true when the last clicked Gameobject was the DeleteConfirmWindow or one of its children, else return false;
 
-### 
-``  
+|Returns||
+|---|---|
+|bool|true when the last clicked GameObject was the DeleteConfirmWindow or one of its children|
 
+### DeleteYes
+`public void DeleteYes()`  
+Delete the Target in the History with targetName as its name, close the DeleteConfirmWindow and Refresh the Button Scroll View
 
-### 
-``  
+### DeleteNo
+`public void DeleteNo()`  
+close the DelteConfirmWindow
+
+### Setup
+`public void Setup(string targetName)`  
+Put the name of the Target in targetName, change the text in message accordingly and set the DeleteConfirmWindow active
+
+|Parameters||
+|---|---|
+|targetName|string: Name of the Target that should get deleted|
 
 [<div align="right">Go To: HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)
