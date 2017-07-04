@@ -3,41 +3,41 @@
 # DeleteButton
 
 `public class DeleteButton : MonoBehaviour`  
-
+Is a component of the gameobject [[DeleteButton|Prefabs#deletebutton]]
 
 # Summary
 
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|||||
-|||||
+|public|Button|deleteButton|An Object of Button (script)|
+|public|LoadContentButton|loadContentButton|An object of [[LoadContentButton|LoadContentButton]]|
+|private|DeleteHandler|deleteHandler|An object of [[DeleteHandler|DeleteHander]]|
 
 ## Methods
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-|||||
-|||||
+||void|Start()||
+|public|void|HandleClick()||
 
 # Fields
 
-`public Transform contentPanel`  
-A reference to itself
+`public Button deleteButton`  
+An Object of Button (script)
 
-`public SimpleObjectPool buttonObjectPool`  
-A reference to ButtonObjectPool
+`public LoadContentButton loadContentButton`  
+An object of [[LoadContentButton|LoadContentButton]
+
+`private DeleteHandler deleteHandler`  
+An object of [[DeleteHandler|DeleteHander]]
 
 # Methods
 
 ### Start
 `void Start()`  
-Calls RefreshDisplay()
 
-### RefreshDisplay
-`public void RefreshDisplay()`  
-Removes all Buttons from the scroll View and then adds a Button for each Target in the targetHistory.json file
+adds a listener to the button that calls [HandleClick()](#handleclick) whenerver the button gets pushed
 
-### AddButtons
-`private void AddButtons()`  
-Adds a Button for each target in the history
+### HandleClick
+`public void HandleClick()`
