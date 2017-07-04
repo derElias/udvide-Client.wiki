@@ -10,9 +10,9 @@ Is a component of the gameobject [[DeleteButton|Prefabs#deletebutton]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Button|deleteButton|An Object of Button (script)|
+|public|Button|deleteButton|An object of Button (script)|
 |public|LoadContentButton|loadContentButton|An object of [[LoadContentButton|LoadContentButton]]|
-|private|DeleteHandler|deleteHandler|An object of [[DeleteHandler|Prefab#deletehander]]|
+|private|DeleteHandler|deleteHandler|An object of [[DeleteHandler|Prefab#deletehandler]]|
 
 ## Methods
 
