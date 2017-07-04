@@ -4,6 +4,7 @@ Würzburg-Schweinfurt
   
 * [[Home|Home]]
 * [[Installation Guide|Installation Guide]]
+* [[Requirements For Development|Requirements For Development]]
 * Scripting
   * [[Assets|Assets]]
   * [[AR Scene|AR Scene]]
