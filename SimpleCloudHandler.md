@@ -1,8 +1,8 @@
-[<div align="left">Back To: FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)
+[<div align="left">Back To: FlashlightButton](https://github.com/derElias/udvide-Client/wiki/FlashlightButton)   
 
 ---
 
-#SimpleCloudHandler
+#SimpleCloudHandler   
 `public class SimpleCloudHandler`
 
 SimpleCloudHandler is a by Vuforia defined class, to allow handling the Cloudrecognition.
