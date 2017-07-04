@@ -69,7 +69,7 @@ Prefab provided by the Vuforia Framework to ...
 
 ## Camera
 
-**Relevant Components:** 
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [ARCamera](#arcamera)  
 **Children:** [BackgroundPlane](#backgroundplane)  
