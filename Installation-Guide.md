@@ -1,6 +1,6 @@
-[<div align="left">Back To: Installation Guide](https://github.com/derElias/udvide-Client/wiki/Home)
+[<div align="left">Back To: Home](https://github.com/derElias/udvide-Client/wiki/Home)
 
-\n
+
 
 
 1. Install [Unity3D](https://store.unity.com/de/?_ga=2.216510422.1388146578.1499082851-1101177682.1499082851) (we used Unity version 5.6.0f3 during development) ***[HowTo](https://www.youtube.com/watch?v=jkV5X6FWvrM)***
