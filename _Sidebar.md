@@ -3,8 +3,8 @@ at University of Applied Sciences <br />
 Würzburg-Schweinfurt
   
 * [[Home|Home]]
-* [[Installation Guide|Installation Guide]]
 * [[Requirements For Development|Requirements For Development]]
+* [[Installation Guide|Installation Guide]]
 * Scripting
   * [[Assets|Assets]]
   * [[AR Scene|AR Scene]]
