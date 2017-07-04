@@ -1,4 +1,4 @@
-[<div align="right">Back To: Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
+[<div align="left">Back To: Installation Guide](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)
 
 1. [Assets](https://github.com/derElias/udvide-Client/wiki/Installation-Guide)   
 2. [AR Scene](https://github.com/derElias/udvide-Client/wiki/AR-Scene)   
