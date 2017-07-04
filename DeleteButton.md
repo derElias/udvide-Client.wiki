@@ -12,7 +12,7 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 |---|---|---|---|
 |public|Button|deleteButton|the Delete Button itself|
 |public|[[LoadContentButton|LoadContentButton]]|loadContentButton|the parent button|
-|private|[[DeleteHandler|Prefabs#deletehandler]]|deleteHandler|An object of [[DeleteHandler|Prefabs#deletehandler]]|
+|private|[[DeleteHandler|Prefabs#deletehandler]]|deleteHandler|The Component [[DeleteHandler|DeleteHandler]] of GameObject [[DeleteHandler|Prefabs#deletehandler]]|
 
 ## Methods
 
@@ -33,7 +33,7 @@ loadContentButton|the parent button
 
 ### deleteHandler
 `private DeleteHandler deleteHandler`  
-An object of [[DeleteHandler|Prefabs#deletehandler]]
+The Component [[DeleteHandler|DeleteHandler]] of GameObject [[DeleteHandler|Prefabs#deletehandler]]
 
 # Methods
 
