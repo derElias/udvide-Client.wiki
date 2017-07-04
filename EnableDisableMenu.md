@@ -1,3 +1,7 @@
+[<div align="left">Back To: CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)
+
+---
+
 # EnableDisableMenu
 
 `public class EnableDisableMenu`
@@ -25,3 +29,7 @@ The name of the Object that should be closed if the other is getting opened
 `void PopUp()`
 
 Check if a object is opened and close it or open it.
+
+---
+
+[<div align="right">Go To: Link](https://github.com/derElias/udvide-Client/wiki/Link)
