@@ -143,6 +143,8 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## Content
 
+For each Target in the targetHistory.json file a [[LoadContentButton|Prefabs#loadcontentbutton]] gets created as a child of Content
+
 **Relevant Components:** [[HistoryScrollList|HistoryScrollList]]  
 **Active:** true  
 **Parent:** [Viewport](#viewport)  
