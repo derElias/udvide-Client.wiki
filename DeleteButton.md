@@ -51,4 +51,4 @@ adds a listener to the [deleteButton](#deletebutton) that calls [HandleClick()](
 
 ---
 
-[<div align="left">Go To: DeleteHandler](https://github.com/derElias/udvide-Client/wiki/DeleteHandler)
+[<div align="right">Go To: DeleteHandler](https://github.com/derElias/udvide-Client/wiki/DeleteHandler)
