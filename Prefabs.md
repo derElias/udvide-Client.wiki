@@ -16,7 +16,7 @@ A LoadContentButton will be created for each target in the targetHhistory.json f
 
 ## LoadContentButton
 
-The button that allows to display the text of a specific target in [[historyText|AR Scene#historyText]]
+The button that allows to display the text of a specific target in [[historyText|AR Scene#historytext]]
 
 **Relevant Components:** [[LoadContentButton|LoadContentButton]]  
 **Active:** true  
