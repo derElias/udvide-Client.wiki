@@ -1,8 +1,11 @@
 # AR Scene
 
-//TODO, Problem: Objects with same name. Linking doesn't work
+The AR Scene is the only scene that is used in Udvide and provides everthing that is needed
+The gameobject hirarchy of the scene
 
 # Object Hirarchy
+
+The gameobject hirarchy of the scene
 
 * [ARCamera](#arcamera)
   * [Camera](#camera)
@@ -77,7 +80,7 @@ Prefab provided by the Vuforia Framework to ...
 
 ## Canvas
 
-**Relevant Components:**  
+**Relevant Components:** [[Flashlight|Flashlight]], [[Link|Link]]  
 **Active:** true  
 **Parent:** none  
 **Children:** [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
@@ -135,7 +138,7 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## Content
 
-**Relevant Components:**  
+**Relevant Components:** [[HistoryScrollList|HistoryScrollList]]  
 **Active:** true  
 **Parent:** [Viewport](#viewport)  
 **Children:** none  
@@ -247,12 +250,14 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## DeleteHandler
 
-**Relevant Components:**  
+**Relevant Components:** [[DeleteHandler|DeleteHandler]]  
 **Active:** true  
 **Parent:** [HistoryPanel](#historypanel)  
 **Children:** none    
 
 ## DeleteConfirmWindow
+
+The Window that pops up, when you click on the DeleteButton
 
 **Relevant Components:**  
 **Active:** false  
@@ -261,12 +266,16 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## Message
 
+The message that appears on the [DeleteConfirmWindow](#deleteconfirmwindow)
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
 **Children:** none  
 
 ## DeleteYesButton
+
+The button on the [DeleteConfirmWindow](#deleteconfirmwindow), that eventually deletes a target from the history
 
 **Relevant Components:**  
 **Active:** true  
@@ -275,12 +284,16 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## YesText
 
+The text on the [DeleteYesButton](#deleteyesbutton), simply saying "Yes"
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [DeleteYesButton](#deleteyesbutton)    
 **Children:** none  
 
 ## DeleteNoButton
+
+The button on the [DeleteConfirmWindow](#deleteconfirmwindow), that closes the window 
 
 **Relevant Components:**  
 **Active:** true  
@@ -289,7 +302,7 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## NoText
 
-
+While it is called "NoText", this is indeed a text that appears on the [DeleteNoButton](#deletenobutton) and simply says "No"
 
 **Relevant Components:**  
 **Active:** true  
@@ -319,7 +332,7 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## EnableDisableMenu
 
-**Relevant Components:**  
+**Relevant Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
@@ -333,12 +346,14 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## EnableDisableHistory
 
-**Relevant Components:**  
+**Relevant Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## StatusUpdate
+
+A textbox that is right now only used to tell the user when he has no internet connection
 
 **Relevant Components:**  
 **Active:** true  
@@ -356,7 +371,7 @@ The Panel at the bottom of the history menu that contains all buttons
 
 Prefab provided by the Vuforia Framework to ...
 
-**Relevant Components:**  
+**Relevant Components:** [[SimpleCloudRecognition|SimpleCloudRecognition]]  
 **Active:** true  
 **Parent:** none  
 **Children:** [ImageTarget](#imagetarget)  
@@ -370,14 +385,14 @@ Prefab provided by the Vuforia Framework to ...
 
 ## LastTarget
 
-**Relevant Components:**  
+**Relevant Components:** [[ImportLastTarget|ImportLastTarget]] 
 **Active:** true  
 **Parent:** none  
 **Children:** none  
 
 ## ButtonObjectPool
 
-**Relevant Components:**  
+**Relevant Components:** [[SimpleObjectPool|SimpleObjectPool]]  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
