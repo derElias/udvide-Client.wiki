@@ -1,5 +1,7 @@
 [<div align="left">Back To: DeleteButton](https://github.com/derElias/udvide-Client/wiki/DeleteButton) 
 
+---
+
 # DeleteHandler
 
 `public class DeleteHandler : MonoBehaviour`  
@@ -75,5 +77,7 @@ Put the name of the Target in targetName, change the text in message accordingly
 |Parameters||
 |---|---|
 |targetName|string: Name of the Target that should get deleted|
+
+---
 
 [<div align="right">Go To: HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)
