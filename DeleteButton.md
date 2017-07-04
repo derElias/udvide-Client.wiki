@@ -23,7 +23,7 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 
 # Fields
 
-### delteButton
+### deleteButton
 `public Button deleteButton`  
 the Delete Button itself
 
