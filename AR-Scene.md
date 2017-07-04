@@ -1,6 +1,6 @@
 # AR Scene
 
-//TODO, Problem: Objects with same name
+//TODO, Problem: Objects with same name. Linking doesn't work
 
 # Object Hirarchy
 
@@ -54,329 +54,337 @@
 
 ## ARCamera
 
-**Components:**  
+Prefab provided by the Vuforia Framework to ...
+
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** [Camera](#camera)  
 
 ## Camera
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [ARCamera](#arcamera)  
 **Children:** [BackgroundPlane](#backgroundplane)  
 
 ## BackgroundPlane
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Camera](#camera)  
 **Children:** none  
 
 ## Canvas
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
 
 ## MenuPanel
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** [FHWS](#fhws), [Facebook](#facebook)  
 
 ## FHWS
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [MenuPanel](#menupanel)  
 **Children:** none  
 
 ## Facebook
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [MenuPanel](#menupanel)  
 **Children:** none  
 
 ## HistoryPanel
 
-**Components:**  
+**Relevant Components:**  
 **Active:** false  
 **Parent:** [Canvas](#canvas)  
 **Children:** [ButtonPanel](#buttonpanel), [History Scroll View](#history-scroll-view), [DeleteHandler](#deletehandler), [DeleteConfirmWindow](#deleteconfirmwindow)  
 
 ## ButtonPanel
 
-**Components:**  
+The Panel at the bottom of the history menu that contains all buttons
+
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [HistoryPanel](#historypanel)  
 **Children:** [Scroll View](#scroll-view)  
 
 ## Scroll View
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [ButtonPanel](#buttonpanel)  
 **Children:** [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
 
 ## Viewport
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Scroll View](#scroll-view)  
 **Children:** [Content](#content)  
 
 ## Content
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Viewport](#viewport)  
 **Children:** none  
 
 ## Scrollbar Horizontal
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Scroll View](#scroll-view)  
 **Children:** [Sliding Area](#sliding-area)  
 
 ## Sliding Area
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Scrollbar Horizontal](#scrollbar-horizontal)  
 **Children:** none  
 
 ## Handle
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Sliding Area](#sliding-area)  
 **Children:** none  
 
 ## Scrollbar Verical
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Scroll View](#scroll-view)  
 **Children:** [Sliding Area](#sliding-area)  
 
 ## Sliding Area
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Scrollbar Vertical](#scrollbar-vertical)  
 **Children:** [Handle](#handle)  
 
 ## Handle
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Sliding Area](#sliding-area)  
 **Children:** none  
 
 ## History Scroll View
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
 
 ## Viewport
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [History Scroll View](#history-scroll-view)    
 **Children:** [HistoryText](#historytext)    
 
 ## HistoryText
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Viewport](#viewport)    
 **Children:** none  
 
 ## Scrollbar Horizontal
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [History Scroll View](#history-scroll-view)    
 **Children:** [Sliding Area](#sliding-area)  
 
 ## Sliding Area
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Scrollbar Horizontal](#scrollbar-horizontal)  
 **Children:** [Handle](#handle)  
 
 ## Handle
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Sliding Area](#sliding-area)  
 **Children:** none  
 
 ## Scrollbar Vertical
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [History Scroll View](#history-scroll-view)    
 **Children:** [Sliding Area](#sliding-area)  
 
 ## Sliding Area
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Scrollbar Vertical](#scrollbar-vertical)  
 **Children:** [Handle](#handle)  
 
 ## Handle
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Sliding Area](#sliding-area)  
 **Children:** none  
 
 ## DeleteHandler
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [HistoryPanel](#historypanel)  
 **Children:** none    
 
 ## DeleteConfirmWindow
 
-**Components:**  
+**Relevant Components:**  
 **Active:** false  
 **Parent:** [HistoryPanel](#historypanel)  
 **Children:** [Message](#message), [DeleteYesButton](#deleteyesbutton), [DeleteNoButton](#deletenobutton)    
 
 ## Message
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
 **Children:** none  
 
 ## DeleteYesButton
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
 **Children:** [YesText](#yestext)  
 
 ## YesText
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [DeleteYesButton](#deleteyesbutton)    
 **Children:** none  
 
 ## DeleteNoButton
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
 **Children:** [NoText](#notext)  
 
 ## NoText
 
-**Components:**  
+
+
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [DeleteNoButton](#deletenobutton)    
 **Children:** none  
 
 ## MenuBar
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## Flashlight
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## History
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## EnableDisableMenu
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## Menu
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## EnableDisableHistory
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## StatusUpdate
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## EventSystem
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
 
 ## CloudRecognition
 
-**Components:**  
+Prefab provided by the Vuforia Framework to ...
+
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** [ImageTarget](#imagetarget)  
 
 ## ImageTarget
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** [CloudRecognition](#cloudrecognition)    
 **Children:** none  
 
 ## LastTarget
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
 
 ## ButtonObjectPool
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
 
 ## LeanTouch
 
-**Components:**  
+**Relevant Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
