@@ -23,12 +23,15 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 
 # Fields
 
+### delteButton
 `public Button deleteButton`  
 the Delete Button itself
 
+### loadContentButton
 `public LoadContentButton loadContentButton`  
 loadContentButton|the parent button
 
+### deleteHandler
 `private DeleteHandler deleteHandler`  
 An object of [[DeleteHandler|Prefabs#deletehandler]]
 
