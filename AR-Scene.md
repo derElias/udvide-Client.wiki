@@ -59,14 +59,14 @@ The gameobject hirarchy of the scene
 
 Prefab provided by the Vuforia Framework to ...
 
-**Relevant Components:**  
+**Relevant Components:** [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)
 **Active:** true  
 **Parent:** none  
 **Children:** [Camera](#camera)  
 
 ## Camera
 
-**Relevant Components:**  
+**Relevant Components:** 
 **Active:** true  
 **Parent:** [ARCamera](#arcamera)  
 **Children:** [BackgroundPlane](#backgroundplane)  
