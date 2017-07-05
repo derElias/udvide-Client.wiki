@@ -5,7 +5,7 @@ Würzburg-Schweinfurt
 * [[Home|Home]]
 * [[Requirements For Development|Requirements For Development]]
 * [[Installation Guide|Installation Guide]]
-* [[SystemRequirements|Systemrequirements]]
+* [[System Requirements|System Requirements]]
 * [[Scripting|Scripting]]
   * [[Assets|Assets]]
   * [[AR Scene|AR Scene]]
