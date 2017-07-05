@@ -14,20 +14,20 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|GameObject|deleteConfirmWindow|The GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]|
-|public|Text|message|The text shown by [[Message|AR Scene#message]]|
-|public|HistoryScrollList|scrollList||
-|private|string|targetName|The name of the Target that should get deleted|
+|public|GameObject|[deleteConfirmWindow](#deleteconfirmwindow)|The GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]|
+|public|Text|[message](#message)|The text shown by [[Message|AR Scene#message]]|
+|public|HistoryScrollList|[scrollList](#scrolllist)||
+|private|string|[targetName](#targetname)|The name of the Target that should get deleted|
 
 ## Methods
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-|void|Update()|Close the DeleteConfirmWindow, when it was not clicked|
-|private|bool|ClickedWindowOrChild()|checks if the last click was on the DeleteConfirmWindow|
-|public|void|DeleteYes()|Delete the Target|
-|public|void|DeleteNo()|close the DeleteConfirmWindow|
-|public|void|Setup(string targetName)|Setup the DeleteHandler|	
+||void|[Update()](#update)|Close the DeleteConfirmWindow, when it was not clicked|
+|private|bool|[ClickedWindowOrChild()](#clickedwindoworchild)|checks if the last click was on the DeleteConfirmWindow|
+|public|void|[DeleteYes()](#deleteyes)|Delete the Target|
+|public|void|[DeleteNo()](#deleteno)|close the DeleteConfirmWindow|
+|public|void|[Setup(string targetName)](#setup)|Setup the DeleteHandler|	
 
 # Fields
 
@@ -52,11 +52,11 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 
 ### Update
 `void Update()`
-Checks where the user clicked last. Closes the DeleteConfirmWindow if the click was not on the window, its children objects or the DelteButton that calls the window  
+Checks where the user clicked last. Closes the DeleteConfirmWindow if the click was not on the window, its children objects or the DelteButton that calls the window.  
 
 ### ClickedWindowOrChild
 `private bool ClickedWindowOrChild()`
-Returns true when the last clicked Gameobject was the DeleteConfirmWindow or one of its children, else return false;
+Returns true when the last clicked Gameobject was the DeleteConfirmWindow or one of its children, else return false.
 
 |Returns||
 |---|---|
@@ -64,15 +64,15 @@ Returns true when the last clicked Gameobject was the DeleteConfirmWindow or one
 
 ### DeleteYes
 `public void DeleteYes()`  
-Delete the Target in the History with targetName as its name, close the DeleteConfirmWindow and Refresh the Button Scroll View
+Delete the Target in the History with targetName as its name, close the DeleteConfirmWindow and Refresh the Button Scroll View.
 
 ### DeleteNo
 `public void DeleteNo()`  
-close the DelteConfirmWindow
+close the DelteConfirmWindow.
 
 ### Setup
 `public void Setup(string targetName)`  
-Put the name of the Target in targetName, change the text in message accordingly and set the DeleteConfirmWindow active
+Put the name of the Target in targetName, change the text in message accordingly and set the DeleteConfirmWindow active.
 
 |Parameters||
 |---|---|
