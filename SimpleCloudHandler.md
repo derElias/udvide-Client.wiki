@@ -5,7 +5,9 @@
 # SimpleCloudHandler   
 `public class SimpleCloudHandler`
 
-SimpleCloudHandler is a by Vuforia defined class, to allow handling the Cloud Recognition.
+SimpleCloudHandler is a by Vuforia defined class, to allow handling the Cloud Recognition.  
+Component of [[CloudRecognition|AR Scene#cloudrecognition]]  
+[Sourcecode]()
 
 # Public Fields
 
