@@ -13,7 +13,7 @@ Component of [[LoadContentButton|Prefabs#loadcontentbutton]]
 |public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|button|The button itself|
 |public|[Text](https://docs.unity3d.com/ScriptReference/UI.Text.html)|nameLabel|The text on the button|
 |private|[[Target|Target]]|target|The Target the button was made for|
-|private|HistoryScrollList|scrollList|The parent gameobject|
+|private|HistoryScrollList|scrollList|A reference to the [[HistoryScrollList|HistoryScrollList]] Component of the parent GameObject [[Content|AR Scene#content]]|
 
 ## Methods
 
@@ -39,22 +39,22 @@ The [[Target|Target]] the Button was made for
 
 ### scrollList
 `private HistoryScrollList scrollList`  
-A reference to the HistoryScrollList, which will contains all LoadContentButtons
+A reference to the [[HistoryScrollList|HistoryScrollList]] Component of [[Content|AR Scene#content]], which will be the parent GameObject that contains all LoadContentButtons
 
 # Methods
 
 ### Start
 `void Start()`  
 See [MonoBehaviour.Start](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Start.html?_ga=2.106201923.1728625481.1499078942-403040647.1490457354)  
-Adds a Listener to button, so whenever the button gets clicked call [HandleClick()](#handleclick)
+Adds a Listener to button, so whenever the button gets clicked call [HandleClick()](#handleclick).
 
 ### HandleClick
 `public void HandleClick()`  
-Puts the Text from target in the history text field
+Puts the Text from target in the history text field.
 
 ### Setup
 `public void Setup(Target currentTarget, HistoryScrollList currentScrollList)`  
-Sets the values for the fields
+Sets the values for the fields.
 
 |Parameters||
 |---|---|
