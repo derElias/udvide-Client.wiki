@@ -7,7 +7,7 @@ And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 
 ### HTC Desire X 
 |Target|Distance|Time 1|Time 2|Time 3|Average|
-|---|---|---|---|
+|---|---|---|---|---|
 |S|S|3|-|5|
 |S|M|-|-|-|
 |S|L|-|-|-|
@@ -20,7 +20,7 @@ And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 
 ### VGA Webcam 
 |Target|Distance|Time 1|Time 2|Time 3|Average|
-|---|---|---|---|
+|---|---|---|---|---|
 |S|S|4|3|3|
 |S|M|-|3|-|
 |S|L|-|-|-|
