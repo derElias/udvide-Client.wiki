@@ -6,7 +6,7 @@ We test 3 diffrent distances: 10cm, 20cm, 30cm
 And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 
 ### HTC Desire X 
-|Target|Distance|Time 1|Time 2|Time 3|Average|
+|Target|Distance|Time 1|Time 2|Time 3|
 |---|---|---|---|---|
 |S|S|3|-|5|
 |S|M|-|-|-|
@@ -19,7 +19,7 @@ And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 |L|L|3|2|4|
 
 ### VGA Webcam 
-|Target|Distance|Time 1|Time 2|Time 3|Average|
+|Target|Distance|Time 1|Time 2|Time 3|
 |---|---|---|---|---|
 |S|S|4|3|3|
 |S|M|-|3|-|
@@ -32,10 +32,9 @@ And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 |L|L|-|4|2|
 
 ### Device3 
-|Test|Time 1|Time 2|Time 3|Average|
-|---|---|---|---|
-|Target|Distance|Time 1|Time 2|Time 3|Average|
-|---|---|---|---|
+
+|Target|Distance|Time 1|Time 2|Time 3|
+|---|---|---|---|---|
 |S|S||||
 |S|M||||
 |S|L||||
