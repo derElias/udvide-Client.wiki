@@ -2,8 +2,8 @@ WIP
 
 # Scanning Test 
 Testing the time (in sconds) it takes from tracking a Target to displaying the Text
-We test 3 diffrent distances: 10cm, 20cm, 30cm  
-And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
+We test 3 diffrent distances: 10cm (S), 20cm (M), 30cm (L)  
+And 3 diffrent sizes for the Target: 6x6cm (S), 8x8cm (M), 10x10cm (L)
 
 ### HTC Desire X 
 |Target|Distance|Time 1|Time 2|Time 3|
@@ -31,19 +31,31 @@ And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 |L|M|2|3|3|
 |L|L|-|4|2|
 
-### Device3 
+### Samsung Galaxy A3
 
 |Target|Distance|Time 1|Time 2|Time 3|
 |---|---|---|---|---|
-|S|S||||
-|S|M||||
-|S|L||||
-|M|S||||
-|M|M||||
-|M|L||||
-|L|S||||
-|L|M||||
-|L|L||||
+|S|S|2|3|3|
+|S|M|-|-|-|
+|S|L|-|-|-|
+|M|S|3|2|2|
+|M|M|4|3|3|
+|M|L|-|-|3|
+|L|S|3|2|2|
+|L|M|3|3|3|
+|L|L|3|-|3|
+
+What distance do people have, when they track a marker?  
+We used a 8x8cm marker and measured the distance someone used at his first attempt to scan the marker and again when he got the text:  
+Person 1: 25cm -> 15cm
+Person 2: 10cm -> 15cm
+Person 3: 20cm -> 20cm
+Person 4: 15cm -> 15cm
+Person 5: 35cm -> 20cm
+
+### Conclusion
+The Average time to display the Text is about 3 seconds and the time doesn't really vary when the marker gets harder to track.  
+An 8x8cm marker seems to have a good size for our usage. It's not too big, so it won't take up too much space, but it's also not too small so the tracking is still good enough for medium range.
 
 # Final Test Case
 
@@ -98,15 +110,6 @@ And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 -> If you click yes the Target gets deleted from the history (and scrollbar refreshes) 
 
 
-**Test:**   
-**Steps:**  
-1.)  
-2.)  
-3.)  
-**Expected Result:**   
-**Observation:**   
+# TargetHistoryTest
 
-
-# TargetHistoryText
-
-To test the TargetHistory, attach the TargetHistoryTest Script to an active GameObject in the Scene and run the Scene. This should produce a File called "log.txt" in the external storage that tells you if a test went wrong
+To test the TargetHistory, attach the TargetHistoryTest Script in the Assets/Udvide/HistoryScripts folder to an active GameObject in the Scene and run the Scene. This should produce a File called "log.txt" in the external storage that tells you if a test went wrong
