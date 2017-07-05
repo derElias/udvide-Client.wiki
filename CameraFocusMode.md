@@ -7,7 +7,9 @@
 `public class CameraFocusMode`
 
 Scanning a Target is sometimes blurry or not focused. This class is setting up the used FocusMode.
-Using the `FOCUS_MODE_CONTINOUSAUTO` was the best way. In order to use something else follow the [different Focus Modes](https://library.vuforia.com/sites/default/api/unity/classVuforia_1_1CameraDevice.html#a9b3f89e32897a76acebd03a5bebb722c)
+Using the `FOCUS_MODE_CONTINOUSAUTO` was the best way. In order to use something else follow the [different Focus Modes](https://library.vuforia.com/sites/default/api/unity/classVuforia_1_1CameraDevice.html#a9b3f89e32897a76acebd03a5bebb722c)  
+Component of [[ARCamera|AR Scene#arcamera]]  
+[Sourcecode]()
 
 # Methods
 
