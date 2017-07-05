@@ -5,7 +5,8 @@
 # FlashlightButton
 
 `public class FlashlightButton`
-Sets the Device Flashlight to on and off using the Android Permissions
+Sets the Device Flashlight to on and off using the Android Permissions.    
+[Sourcecode]()
 
 # Public Method
 
