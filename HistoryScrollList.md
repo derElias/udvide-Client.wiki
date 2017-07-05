@@ -3,7 +3,9 @@
 # HistoryScrollList
 
 `public class HistoryScrollList : MonoBehaviour`  
-The scroll view that handles the [[LoadContentButtons|LoadContentButton]] for the History
+The scroll view that handles the [[LoadContentButtons|LoadContentButton]] for the History.  
+Component of [[Content|AR Scene#content]]  
+[Sourcecode]()
 
 # Summary
 
