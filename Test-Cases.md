@@ -3,46 +3,48 @@ WIP
 # Scanning Test 
 Testing the time (in sconds) it takes from tracking a Target to displaying the Text
 We test 3 diffrent distances: 10cm, 20cm, 30cm  
-And 3 diffrent sizes for the Target: 3x3cm, 6x6cm, 9x9cm
+And 3 diffrent sizes for the Target: 6x6cm, 8x8cm, 10x10cm
 
-### Device1 
-|Test|Time 1|Time 2|Time 3|Average|
+### HTC Desire X 
+|Target|Distance|Time 1|Time 2|Time 3|Average|
 |---|---|---|---|
-|Test A||||
-|Test B||||
-|Test C||||
-|Test D||||
-|Test E||||
-|Test F||||
-|Test G||||
-|Test H||||
-|Test I||||
+|S|S|3|-|5|
+|S|M|-|-|-|
+|S|L|-|-|-|
+|M|S|3|3|5|
+|M|M|3|-|4|
+|M|L|3|-|-|
+|L|S|3|2|2|
+|L|M|3|4|-|
+|L|L|3|2|4|
 
-### Device2 
-|Test|Time 1|Time 2|Time 3|Average|
+### VGA Webcam 
+|Target|Distance|Time 1|Time 2|Time 3|Average|
 |---|---|---|---|
-|Test A||||
-|Test B||||
-|Test C||||
-|Test D||||
-|Test E||||
-|Test F||||
-|Test G||||
-|Test H||||
-|Test I||||
+|S|S|4|3|3|
+|S|M|-|3|-|
+|S|L|-|-|-|
+|M|S|3|2|3|
+|M|M|5|3|-|
+|M|L|-|-|-|
+|L|S|3|2|3|
+|L|M|2|3|3|
+|L|L|-|4|2|
 
 ### Device3 
 |Test|Time 1|Time 2|Time 3|Average|
 |---|---|---|---|
-|Test A||||
-|Test B||||
-|Test C||||
-|Test D||||
-|Test E||||
-|Test F||||
-|Test G||||
-|Test H||||
-|Test I||||
+|Target|Distance|Time 1|Time 2|Time 3|Average|
+|---|---|---|---|
+|S|S||||
+|S|M||||
+|S|L||||
+|M|S||||
+|M|M||||
+|M|L||||
+|L|S||||
+|L|M||||
+|L|L||||
 
 # Final Test Case
 
