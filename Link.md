@@ -6,7 +6,9 @@
 
 `public class Link`
 
-A class containing all the URL´s attached to the application.
+A class containing all the URL´s attached to the application.  
+Component of [[FHWS|AR Scene#fhws]], [[Facebook|AR Scene#facebook]]  
+[Sourcecode]()
 
 # Protected Methods
 
