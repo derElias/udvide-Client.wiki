@@ -42,7 +42,7 @@ The Component [[DeleteHandler|DeleteHandler]] of GameObject [[DeleteHandler|Pref
 # Methods
 
 ### HandleClick
-`public void HandleClick()`
+`public void HandleClick()`  
 Takes the target name from [loadContentButton](#loadcontentbutton).nameLabel to set the [[targetName|DeleteHandler#targetname]] for [delteHandler](#deletehandler)
 
 ### Start
