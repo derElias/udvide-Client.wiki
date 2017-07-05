@@ -6,7 +6,10 @@
 
 `public class EnableDisableMenu`
 
-A Script allowing opening the Menus in the Toolbar without overlapping it.
+A Script allowing opening the Menus in the Toolbar without overlapping it.  
+Component of [[EnableDisableMenu|AR Scene#enabledisablemenu]], [[EnableDisableHistory|AR Scene#enabledisablehistory]]  
+[Sourcecode]()
+
 
 # Public Fields
 
