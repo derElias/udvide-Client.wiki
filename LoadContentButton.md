@@ -1,9 +1,9 @@
-* WIP * WIP * WIP * WIP * WIP *
-
 # LoadContentButton
 
 `public class LoadContentButton : MonoBehaviour`  
-This Script is used for the LoadContentButton. It allows to set the the text of a specific [[Target|Target]] in the history Text
+This Script is used for the LoadContentButton. It allows to set the the text of a specific [[Target|Target]] in the history Text.  
+Component of [[LoadContentButton|Prefabs#loadcontentbutton]]  
+[Sourcecode]()
 
 # Summary
 
