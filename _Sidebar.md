@@ -5,7 +5,8 @@ Würzburg-Schweinfurt
 * [[Home|Home]]
 * [[Requirements For Development|Requirements For Development]]
 * [[Installation Guide|Installation Guide]]
-* Scripting
+* [[SystemRequirements|Systemrequirements]]
+* [[Scripting|Scripting]]
   * [[Assets|Assets]]
   * [[AR Scene|AR Scene]]
   * Udvide Scripts
@@ -25,3 +26,4 @@ Würzburg-Schweinfurt
       * [[TargetContainer|TargetContainer]]
       * [[TargetHistory|TargetHistory]]
   * [[Prefabs|Prefabs]]
+* [[Test Cases|Test Cases]]
