@@ -1,3 +1,7 @@
+[<div align="left">Go To: TargetHistory](https://github.com/derElias/udvide-Client/wiki/TargetHistory)
+
+---
+
 # Prefabs
 
 [What is a Prefab?](https://docs.unity3d.com/Manual/Prefabs.html)  
@@ -49,3 +53,7 @@ The Icon on the [DeleteButton](#deletebutton)
 **Active:** true  
 **Parent:** [DeleteButton](#deletebutton)  
 **Children:** none  
+
+---
+
+[<div align="right">Go To: Test Cases](https://github.com/derElias/udvide-Client/wiki/Test-Cases)
