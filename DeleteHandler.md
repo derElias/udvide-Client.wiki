@@ -16,7 +16,7 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 |---|---|---|---|
 |public|GameObject|[deleteConfirmWindow](#deleteconfirmwindow)|The GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]|
 |public|Text|[message](#message)|The text shown by [[Message|AR Scene#message]]|
-|public|HistoryScrollList|[scrollList](#scrolllist)|A reference to the [[HistoryScrollList|HistoryScrollList]] Component of [[Content|AR Scene#content]]|
+|public|[[[[HistoryScrollList|HistoryScrollList]]|[scrollList](#scrolllist)|A reference to the [[HistoryScrollList|HistoryScrollList]] Component of [[Content|AR Scene#content]]|
 |private|string|[targetName](#targetname)|The name of the Target that should get deleted|
 
 ## Methods
