@@ -49,7 +49,8 @@ We tested 3 different distances: 10cm (S), 20cm (M), 30cm (L) and 3 different si
 |L|L|3|-|3|
 
 ### What distance do people have, when they track a marker?  
-We used a 8x8cm marker and measured the distance someone used at his first attempt to scan the marker and again when he got the text:  
+We used a 8x8cm marker and measured the distance between device and marker.  
+First value is the persons first attempt to scan the marker, second value is when the text got displayed:  
 Person 1: 25cm -> 15cm  
 Person 2: 10cm -> 15cm  
 Person 3: 20cm -> 20cm  
