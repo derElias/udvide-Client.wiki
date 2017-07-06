@@ -1,3 +1,7 @@
+[<div align="left">Go To: ImportLastTarget](https://github.com/derElias/udvide-Client/wiki/ImportLastTarget)
+
+---
+
 # LoadContentButton
 
 `public class LoadContentButton : MonoBehaviour`  
@@ -60,3 +64,8 @@ Sets the values for the fields.
 |---|---|
 |currentTarget|[[Target|Target]]: The [[Target|Target]]|
 |currentScrollList|HistoryScrollList: A reference to the HistoryScrollList, the parent gameobject|
+
+
+---
+
+[<div align="right">Go To: SimpleObjectPool](https://github.com/derElias/udvide-Client/wiki/SimpleObjectPool)
