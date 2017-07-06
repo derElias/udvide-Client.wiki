@@ -1,3 +1,7 @@
+[<div align="left">Go To: HistoryScrollList](https://github.com/derElias/udvide-Client/wiki/HistoryScrollList)
+
+---
+
 # ImportLastTarget
 
 `public class ImportLastTarget : MonoBehaviour`  
@@ -16,3 +20,7 @@ The GameObject [[HistoryText|AR Scene#historytext]], that displays the text of a
 ### GetLastTarget()
 `public void GetLastTarget()`  
 Takes the most recently scanned Target from the target history and puts its text in [[HistoryText|AR Scene#historytext]]. Sets Text to "History is empty", if the history is empty
+
+---
+
+[<div align="right">Go To: LoadContentButton](https://github.com/derElias/udvide-Client/wiki/LoadContentButton)
