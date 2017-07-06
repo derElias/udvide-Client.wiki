@@ -136,7 +136,7 @@ GameObject that allows scrolling though the button panel
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [ButtonPanel](#buttonpanel)  
-**Children:** [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
+**Children:** Viewport, Scrollbar Horizontal, Scrollbar Vertical  
 
 ## Content
 
@@ -144,7 +144,7 @@ This contains the scrollable content in the button panel. For each Target in the
 
 **Relevant Components:** [[HistoryScrollList|HistoryScrollList]]  
 **Active:** true  
-**Parent:** [Viewport](#viewport)  
+**Parent:** Viewport  
 **Children:** none  
 
 ## History Scroll View
@@ -162,7 +162,7 @@ The textfield in the history menu that displays the text of a target
 
 **Relevant Components:**  
 **Active:** true  
-**Parent:** [Viewport](#viewport)    
+**Parent:** Viewport    
 **Children:** none  
 
 ## DeleteHandler
