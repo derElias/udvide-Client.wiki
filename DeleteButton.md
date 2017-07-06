@@ -14,8 +14,8 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Button|€deleteButton](#deletebutton)|The Delete Button itself|
-|public|[[LoadContentButton|LoadContentButton]]|[loadContentButton](#loadContentButton)|A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[Prefabs|#loadcontentbutton]|
+|public|Button|[deleteButton](#deletebutton)|The Delete Button itself|
+|public|[[LoadContentButton|LoadContentButton]]|[loadContentButton](#loadContentButton)|A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[LoadContentButton|Prefabs#loadcontentbutton]]|
 |private|[[DeleteHandler|Prefabs#deletehandler]]|[deleteHandler](#deleteHandler)|The Component [[DeleteHandler|DeleteHandler]] of the GameObject [[DeleteHandler|Prefabs#deletehandler]]|
 
 ## Methods
@@ -33,7 +33,7 @@ the Delete Button itself
 
 ### loadContentButton
 `public LoadContentButton loadContentButton`  
-A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[Prefabs|#loadcontentbutton]
+A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[LoadContentButton|Prefabs#loadcontentbutton]]
 
 ### deleteHandler
 `private DeleteHandler deleteHandler`  
@@ -43,7 +43,7 @@ The Component [[DeleteHandler|DeleteHandler]] of GameObject [[DeleteHandler|Pref
 
 ### Start
 `void Start()`  
-adds a listener to the [deleteButton](#deletebutton) that calls [HandleClick()](#handleclick) whenerver the button gets pushed
+adds a listener to the [deleteButton](#deletebutton) that calls [HandleClick()](#handleclick) whenever the button gets pushed
 
 ### HandleClick
 `public void HandleClick()`  
