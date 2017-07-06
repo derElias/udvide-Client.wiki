@@ -14,16 +14,16 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Button|deleteButton|the Delete Button itself|
-|public|[[LoadContentButton|LoadContentButton]]|loadContentButton|the parent button|
-|private|[[DeleteHandler|Prefabs#deletehandler]]|deleteHandler|The Component [[DeleteHandler|DeleteHandler]] of GameObject [[DeleteHandler|Prefabs#deletehandler]]|
+|public|Button|(deleteButton)[#deletebutton]|The Delete Button itself|
+|public|[[LoadContentButton|LoadContentButton]]|(loadContentButton)[#loadContentButton]|A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[Prefabs|#loadcontentbutton]|
+|private|[[DeleteHandler|Prefabs#deletehandler]]|(deleteHandler)[#deleteHandler]|The Component [[DeleteHandler|DeleteHandler]] of the GameObject [[DeleteHandler|Prefabs#deletehandler]]|
 
 ## Methods
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-|public|void|HandleClick()|sets the targetName for [deleteHandler](#deletehandler)|
 ||void|Start()|set a listener for [deleteButton](#deletebutton)|
+|public|void|HandleClick()|sets the targetName for [deleteHandler](#deletehandler)|
 
 # Fields
 
@@ -33,7 +33,7 @@ the Delete Button itself
 
 ### loadContentButton
 `public LoadContentButton loadContentButton`  
-the parent button
+A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[Prefabs|#loadcontentbutton]
 
 ### deleteHandler
 `private DeleteHandler deleteHandler`  
@@ -41,13 +41,13 @@ The Component [[DeleteHandler|DeleteHandler]] of GameObject [[DeleteHandler|Pref
 
 # Methods
 
-### HandleClick
-`public void HandleClick()`  
-Takes the target name from [loadContentButton](#loadcontentbutton).nameLabel to set the [[targetName|DeleteHandler#targetname]] for [delteHandler](#deletehandler)
-
 ### Start
 `void Start()`  
 adds a listener to the [deleteButton](#deletebutton) that calls [HandleClick()](#handleclick) whenerver the button gets pushed
+
+### HandleClick
+`public void HandleClick()`  
+Takes the target name from [loadContentButton](#loadcontentbutton).nameLabel to set the [[targetName|DeleteHandler#targetname]] for [delteHandler](#deletehandler)
 
 ---
 
