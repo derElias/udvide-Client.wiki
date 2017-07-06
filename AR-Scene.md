@@ -105,7 +105,7 @@ The Menu Panel
 
 ## FHWS
 
-A Hyperlink Butoon
+A Hyperlink Button to the fhws.de
 
 **Udvide Components:**  
 **Active:** true  
@@ -114,7 +114,7 @@ A Hyperlink Butoon
 
 ## Facebook
 
-A Hyperlink Butoon
+A Hyperlink Button to the fhws facebook page
 
 **Udvide Components:**  
 **Active:** true  
@@ -267,7 +267,7 @@ The Button the bring up the history menu
 
 ## EnableDisableMenu
 
-This handles the enable disable Menu Behaivour
+This handles the enable disable menu behaivour
 
 **Udvide Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
@@ -285,7 +285,7 @@ The button to bring up the menu
 
 ## EnableDisableHistory
 
-This handles the enable disable History Behaivour
+This handles the enable disable history behaivour
 
 **Udvide Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
@@ -322,7 +322,7 @@ Prefab provided by the Vuforia Framework to set up the CloudRecognition
 
 ## ImageTarget
 
-Shows the Camera where to bring up the AR Object
+Shows the camera where to bring up the AR object
 
 **Udvide Components:**  
 **Active:** true  
@@ -331,7 +331,7 @@ Shows the Camera where to bring up the AR Object
 
 ## LastTarget
 
-GameObject can load the text of most recently scannend target into [HistoryText](#historytext) 
+GameObject that loads the text of the most recently scannend target into [HistoryText](#historytext) 
 
 **Udvide Components:** [[ImportLastTarget|ImportLastTarget]]  
 **Active:** true  
