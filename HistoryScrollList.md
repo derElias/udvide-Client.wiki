@@ -1,4 +1,6 @@
-* WIP * WIP * WIP * WIP * WIP *
+[<div align="left">Back To: DeleteHandler](https://github.com/derElias/udvide-Client/wiki/DeleteHandler) 
+
+---
 
 # HistoryScrollList
 
@@ -61,3 +63,8 @@ Deletes all buttons that are in the current scroll view
 ### SetText
 `public void SetText(string text)`  
 set the text for the historyText
+
+
+---
+
+[<div align="right">Go To: ImportLastTarget](https://github.com/derElias/udvide-Client/wiki/ImportLastTarget)
