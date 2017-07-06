@@ -13,7 +13,7 @@ Component of [[Content|AR Scene#content]]
 |Access|Type|Name|Comment|
 |---|---|---|---|
 |public|Transform|[contentPanel](#contentpanel)|The content panel itself|
-|public|[[SimpleObjectPool|SimpleObjectPool][buttonObjectPool][#buttonobjectpool)|A reference to ButtonObjectPool|
+|public|[[SimpleObjectPool|SimpleObjectPool]]|[buttonObjectPool](#buttonobjectpool)|A reference to ButtonObjectPool|
 |public|TextMeshProUGUI|[historyText](historytext)|The [[HistoryText|#historytext]]|
 
 ## Methods
