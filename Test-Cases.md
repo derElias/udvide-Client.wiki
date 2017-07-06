@@ -77,14 +77,29 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 
 # Final Test Case
 
-//Potential example test?
+If a test is going wrong please open an issue with the Test Case and Observation.
+
+**Test:** Test Name 
+**Steps:** Steps to reproduce
+1.) 
+2.)
+**Times to repeat:** How many times
+**Expected Result:**  What should happen
+**Observation:**  What actually happens
+
+**Testing Times**
+S: 25 Times
+M: 50 Times
+L: 100 Times   
+
 
 **Test:** Scann Target  
 **Steps:**  
 1.) Start App  
 2.) Keep a distance of about about 15-20cm between target and device  
 3.) Focus the target with Camera  
-4.) Wait up to 5 seconds  
+4.) Wait up to 5 seconds 
+**Times to repeat:** S 
 **Expected Result:** Target Text gets displayed in the middle of the Target  
 **Observation:** after 3 seconds, Target Text gets displayed in the middle of the Target  
 
@@ -93,26 +108,43 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 **Steps:**  
 1.) Click on the Flashlight Icon  
 2.) Wait a moment, then click it again  
-3.) Repeat a few times  
+**Times to repeat:** L
 **Expected Result:** Flashlight turns on/off when the button is pushed   
-**Observation:**   
+**Observation: **   Flashlight allways turns on/off 
 
 
 **Test:** History Menu  
 **Steps:** 
 1.) Start App  
 2.) Click on History Icon  
+**Times to repeat:** L
 **Expected Result:** History Menu comes up, showing the Text of the most recently scanned Target and a Scroll View with Buttons for each Target that are stored in the targetHistory.json file. The text on the Button is the name of the Target  
-**Observation:** as expected
+**Observation:** After repeating it 20 Times the history is opened but the Target name and the delete icon are not shown.
 
 
-**Test:**   
+**Test:**  Menu Button
 **Steps:**  
-1.)  
-2.)  
-3.)  
-**Expected Result:**   
-**Observation:**   
+1.) Start App
+2.) Click on the Menu Button
+**Times to repeat:** L
+**Expected Result:**  Menu is allways shown up/closed when button is pushed. If the History is open this should be closed. 
+**Observation:**   History is allways closed.
+
+**Test:** Smoke Test
+**Steps:**  
+1.) Open the Application
+2.) Scan a few Targets with flashlight on/off
+3.) Zoom in and out
+4.) Click the Menu button a few times
+5.) Click the History button a few times
+6.) Delete some scanned Targets from the History
+7.) Press the Scan and FHWS Buttons
+8.) Scan another Targets
+9.) Minimize the application and open it again
+10.) Scan another Targets
+**Times to repeat:** M
+**Expected Result:** The application is allways working as it should, no crashes or frezzes.
+**Observation:**   The app works as it should.
 
 
 //Some things to test  
