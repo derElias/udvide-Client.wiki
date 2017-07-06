@@ -5,10 +5,24 @@
 WIP
 
 # Scanning Test 
-Testing the time (in sconds) it takes from tracking a Target to displaying the Text  
+Testing the time (in seconds) it takes from tracking a Target to displaying the Text  
 We tested 3 different distances: 10cm (S), 20cm (M), 30cm (L) and 3 different sizes for the Target: 6x6cm (S), 8x8cm (M), 10x10cm (L) with different devices
 
+### OnePlus 3
+|Target|Distance|Time 1|Time 2|Time 3|
+|---|---|---|---|---|
+|S|S|4|3|3|
+|S|M|3|2|2|
+|S|L|3|3|3|
+|M|S|4|4|3|
+|M|M|3|3|4|
+|M|L|3|3|3|
+|L|S|3|2|2|
+|L|M|3|4|2|
+|L|L|3|2|4|
+
 ### HTC Desire X 
+
 |Target|Distance|Time 1|Time 2|Time 3|
 |---|---|---|---|---|
 |S|S|3|-|5|
