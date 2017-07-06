@@ -1,3 +1,7 @@
+[<div align="left">Go To: Target](https://github.com/derElias/udvide-Client/wiki/Target)
+
+---
+
 # TargetContainer
 
 `public class TargetContainer`  
@@ -30,3 +34,7 @@ Simple getter method. Returns [targets](#targets)
 |Returns||
 |---|---|
 |List<[[Target|Target]]>|the list of Targets saved in [targets](#targets)|
+
+---
+
+[<div align="right">Go To: TargetHistory](https://github.com/derElias/udvide-Client/wiki/TargetHistory)
