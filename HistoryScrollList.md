@@ -14,7 +14,7 @@ Component of [[Content|AR Scene#content]]
 |---|---|---|---|
 |public|Transform|[contentPanel](#contentpanel)|The content panel itself|
 |public|[[SimpleObjectPool|SimpleObjectPool]]|[buttonObjectPool](#buttonobjectpool)|A reference to ButtonObjectPool|
-|public|TextMeshProUGUI|[historyText](historytext)|The [[HistoryText|#historytext]]|
+|public|TextMeshProUGUI|[historyText](historytext)|The [[HistoryText|AR Scene#historytext]]|
 
 ## Methods
 
@@ -52,7 +52,7 @@ Removes all Buttons from the scroll View and then adds a Button for each Target 
 
 ### AddButtons
 `private void AddButtons()`  
-Adds a Button for each target in the history
+Adds a Button for each target in the history, while the newest targets are at the top
 
 ### RemoveButtons
 `private void RemoveButtons()`  
