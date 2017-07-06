@@ -128,7 +128,7 @@ L: 100 Times
 2.) Click on the Menu Button   
 **Times to repeat:** L    
 **Expected Result:**  Menu is allways shown up/closed when button is pushed. If the History is open this should be closed.       
-**Observation:**     History is allways closed.    
+**Observation:**     History is allways closed and menu is allways shown up.   
 
 **Test:** Smoke Test   
 **Steps:**    
