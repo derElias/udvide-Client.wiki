@@ -1,9 +1,8 @@
 WIP
 
 # Scanning Test 
-Testing the time (in sconds) it takes from tracking a Target to displaying the Text
-We test 3 diffrent distances: 10cm (S), 20cm (M), 30cm (L)  
-And 3 diffrent sizes for the Target: 6x6cm (S), 8x8cm (M), 10x10cm (L)
+Testing the time (in sconds) it takes from tracking a Target to displaying the Text  
+We tested 3 different distances: 10cm (S), 20cm (M), 30cm (L) and 3 different sizes for the Target: 6x6cm (S), 8x8cm (M), 10x10cm (L) with different devices
 
 ### HTC Desire X 
 |Target|Distance|Time 1|Time 2|Time 3|
@@ -112,4 +111,4 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 
 # TargetHistoryTest
 
-To test the TargetHistory, attach the TargetHistoryTest Script in the Assets/Udvide/HistoryScripts folder to an active GameObject in the Scene and run the Scene. This should produce a File called "log.txt" in the external storage that tells you if a test went wrong
+To test the TargetHistory, attach the TargetHistoryTest Script in the Assets/UdvideScripts/HistoryScripts folder to an active GameObject in the Scene and run the Scene. This should produce a File called "log.txt" in the external storage that tells you if a test went wrong
