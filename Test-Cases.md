@@ -85,10 +85,11 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 **Observation:** as expected
 
 
-**Test: Menu Button**   
+**Test: **   
 **Steps:**  
 1.)  
 2.)  
+3.)  
 **Expected Result:**   
 **Observation:**   
 
