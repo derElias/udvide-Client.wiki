@@ -60,7 +60,7 @@ The GameObject hirarchy of the scene
 
 ## ARCamera
 
-Prefab provided by the Vuforia Framework to ...
+Prefab provided by the Vuforia Framework to handle the Camera Behaivour
 
 **Udvide Components:** [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)  
 **Active:** true   
@@ -69,12 +69,16 @@ Prefab provided by the Vuforia Framework to ...
 
 ## Camera
 
+Unity Scene Object 
+
 **Udvide Components:**  
 **Active:** true  
 **Parent:** [ARCamera](#arcamera)  
 **Children:** [BackgroundPlane](#backgroundplane)  
 
 ## BackgroundPlane
+
+A Plane used for the UI Design
 
 **Udvide Components:**  
 **Active:** true  
@@ -92,6 +96,8 @@ Contains the UI content
 
 ## MenuPanel
 
+The Menu Panel
+
 **Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
@@ -99,12 +105,16 @@ Contains the UI content
 
 ## FHWS
 
+A Hyperlink Butoon
+
 **Udvide Components:**  
 **Active:** true  
 **Parent:** [MenuPanel](#menupanel)  
 **Children:** none  
 
 ## Facebook
+
+A Hyperlink Butoon
 
 **Udvide Components:**  
 **Active:** true  
@@ -230,12 +240,16 @@ While it is called "NoText", this is indeed a text that appears on the [DeleteNo
 
 ## MenuBar
 
+A Bar used for the UI Design
+
 **Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## Flashlight
+
+The Button to toggle the Flashlight
 
 **Udvide Components:**  
 **Active:** true  
@@ -253,6 +267,8 @@ The Button the bring up the history menu
 
 ## EnableDisableMenu
 
+This handles the enable disable Menu Behaivour
+
 **Udvide Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
@@ -268,6 +284,8 @@ The button to bring up the menu
 **Children:** none  
 
 ## EnableDisableHistory
+
+This handles the enable disable History Behaivour
 
 **Udvide Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
@@ -295,7 +313,7 @@ Handles input, raycasting, and sending events
 
 ## CloudRecognition
 
-Prefab provided by the Vuforia Framework to ...
+Prefab provided by the Vuforia Framework to set up the CloudRecognition 
 
 **Udvide Components:** [[SimpleCloudHandler|SimpleCloudHandler]]  
 **Active:** true  
@@ -303,6 +321,8 @@ Prefab provided by the Vuforia Framework to ...
 **Children:** [ImageTarget](#imagetarget)  
 
 ## ImageTarget
+
+Shows the Camera where to bring up the AR Object
 
 **Udvide Components:**  
 **Active:** true  
@@ -328,6 +348,8 @@ used for the creation/deletion of the [[LoadContentButtons|Prefabs#loadcontentbu
 **Children:** none  
 
 ## LeanTouch
+
+This is handling the touch controls
 
 **Udvide Components:**  
 **Active:** true  
