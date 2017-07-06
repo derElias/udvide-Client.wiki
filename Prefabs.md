@@ -5,7 +5,7 @@ Right now there is only one prefab we created for this project.
 
 # LoadContentButton
 
-A LoadContentButton will be created for each target in the targetHhistory.json file. The buttons will be a child of [[Content|AR Scene#content]].
+A LoadContentButton will be created for each target in the targetHistory.json file. The buttons will be a child of [[Content|AR Scene#content]].
 
 ### Gameobject Hirarchy:  
 
@@ -42,6 +42,8 @@ Is a button on [LoadContentButton](#loadcontentbutton), that opens a window ([[D
 **Children:** [Image](#image)  
 
 ## Image
+
+The Icon on the (DeleteButton)[#deletebutton]
 
 **Relevant Components:**  
 **Active:** true  
