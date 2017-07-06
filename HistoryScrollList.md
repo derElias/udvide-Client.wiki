@@ -12,15 +12,15 @@ Component of [[Content|AR Scene#content]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Transform|contentPanel|A reference to itself|
-|public|SimpleObjectPool|buttonObjectPool|A reference to ButtonObjectPool|
-|public|TextMeshProUGUI|historyText|A reference to HistoryText|
+|public|Transform|(contentPanel)[#contentpanel]|The content panel itself|
+|public|SimpleObjectPool|(buttonObjectPool)[#buttonobjectpool]|A reference to ButtonObjectPool|
+|public|TextMeshProUGUI|(historyText)[historytext]|The [[HistoryText|#historytext]]|
 
 ## Methods
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-||void|Start()||
+||void|[Start()](#start)||
 |public|void|[RefreshDisplay()](#refreshdisplay)|calls RemoveButtons() then AddButtons()|
 |private|void|[AddButtons()](#addbuttons)|Adds a button for each [[Target|Target]] in the history|
 |private|void|[RemoveButtons()](#removebuttons)|Deletes all buttons that are in the current scroll view|
