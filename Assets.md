@@ -14,7 +14,8 @@ Use the [Vuforia SDK](https://developer.vuforia.com/downloads/sdk) to build Andr
 
 # LeanTouch
 
-[Lean Touch](https://www.assetstore.unity3d.com/en/#!/content/30111) is an input library that makes handling gestures (e.g. Pinch, Twist) incredibly easy across all devices and resolutions.
+[Lean Touch](https://www.assetstore.unity3d.com/en/#!/content/30111) is an input library that makes handling gestures (e.g. Pinch, Twist) incredibly easy across all devices and resolutions.  
+Used to change the text size of a target when it is scanned.  
 
 
 # FrameWork
