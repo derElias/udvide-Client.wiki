@@ -83,6 +83,8 @@ Prefab provided by the Vuforia Framework to ...
 
 ## Canvas
 
+Contains the UI content
+
 **Relevant Components:** [[FlashlightButton|FlashlightButton]], [[Link|Link]]  
 **Active:** true  
 **Parent:** none  
@@ -120,7 +122,7 @@ The menu for the History
 
 ## ButtonPanel
 
-The Panel at the bottom of the history menu that contains all buttons
+The Panel at the bottom of the history menu that contains the buttons to load the text of a specific target
 
 **Relevant Components:**  
 **Active:** true  
@@ -129,21 +131,16 @@ The Panel at the bottom of the history menu that contains all buttons
 
 ## Scroll View
 
+GameObject that allows scrolling though the button panel
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [ButtonPanel](#buttonpanel)  
 **Children:** [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
 
-## Viewport
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Scroll View](#scroll-view)  
-**Children:** [Content](#content)  
-
 ## Content
 
-For each Target in the targetHistory.json file a [[LoadContentButton|Prefabs#loadcontentbutton]] gets created as a child of Content
+This contains the scrollable content in the button panel. For each Target in the targetHistory.json file a [[LoadContentButton|Prefabs#loadcontentbutton]] gets created as a child of Content
 
 **Relevant Components:** [[HistoryScrollList|HistoryScrollList]]  
 **Active:** true  
@@ -152,17 +149,12 @@ For each Target in the targetHistory.json file a [[LoadContentButton|Prefabs#loa
 
 ## History Scroll View
 
+The scroll view allows scrolling through the history text
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** none  
-**Children:** [Viewport](#viewport), [Scrollbar Horizontal](#scrollbar-horizontal), [Scrollbar Vertical](#scrollbar-vertical)  
-
-## Viewport
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [History Scroll View](#history-scroll-view)    
-**Children:** [HistoryText](#historytext)    
+**Children:** Viewport, Scrollbar Horizontal, Scrollbar Vertical  
 
 ## HistoryText
 
@@ -174,6 +166,8 @@ The textfield in the history menu that displays the text of a target
 **Children:** none  
 
 ## DeleteHandler
+
+This object contains the script for deleting a [[Target|Target]] from the history
 
 **Relevant Components:** [[DeleteHandler|DeleteHandler]]  
 **Active:** true  
@@ -250,6 +244,8 @@ While it is called "NoText", this is indeed a text that appears on the [DeleteNo
 
 ## History
 
+The Button the bring up the history menu
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
@@ -263,6 +259,8 @@ While it is called "NoText", this is indeed a text that appears on the [DeleteNo
 **Children:** none  
 
 ## Menu
+
+The button to bring up the menu
 
 **Relevant Components:**  
 **Active:** true  
@@ -287,6 +285,9 @@ A textbox that is right now only used to tell the user when he has no internet c
 
 ## EventSystem
 
+Gets autocreated when you create a UI element.  
+Handles input, raycasting, and sending events
+
 **Relevant Components:**  
 **Active:** true  
 **Parent:** none  
@@ -310,12 +311,16 @@ Prefab provided by the Vuforia Framework to ...
 
 ## LastTarget
 
+GameObject can load the text of most recently scannend target into [HistoryText](#historytext) 
+
 **Relevant Components:** [[ImportLastTarget|ImportLastTarget]]  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
 
 ## ButtonObjectPool
+
+used for the creation/deletion of the [[LoadContentButtons|Prefabs#loadcontentbutton]] under [Content](#content)
 
 **Relevant Components:** [[SimpleObjectPool|SimpleObjectPool]]  
 **Active:** true  
