@@ -12,9 +12,9 @@ Component of [[Content|AR Scene#content]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Transform|(contentPanel)[#contentpanel]|The content panel itself|
-|public|SimpleObjectPool|(buttonObjectPool)[#buttonobjectpool]|A reference to ButtonObjectPool|
-|public|TextMeshProUGUI|(historyText)[historytext]|The [[HistoryText|#historytext]]|
+|public|Transform|[contentPanel](#contentpanel)|The content panel itself|
+|public|[[SimpleObjectPool|SimpleObjectPool][buttonObjectPool][#buttonobjectpool)|A reference to ButtonObjectPool|
+|public|TextMeshProUGUI|[historyText](historytext)|The [[HistoryText|#historytext]]|
 
 ## Methods
 
