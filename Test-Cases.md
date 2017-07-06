@@ -85,7 +85,7 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 **Observation:** as expected
 
 
-**Test: **   
+**Test:**   
 **Steps:**  
 1.)  
 2.)  
@@ -94,7 +94,7 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 **Observation:**   
 
 
-//Some things to test
+//Some things to test  
 -> Scann a Target  
 -> Text gets displayed in the middle, focus works  
 -> Zoom in on the Text that gets displayed  
