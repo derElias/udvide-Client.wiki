@@ -62,21 +62,21 @@ The GameObject hirarchy of the scene
 
 Prefab provided by the Vuforia Framework to ...
 
-**Relevant Components:** [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)  
+**Udvide Components:** [CameraFocusMode](https://github.com/derElias/udvide-Client/wiki/CameraFocusMode)  
 **Active:** true   
 **Parent:** none  
 **Children:** [Camera](#camera)  
 
 ## Camera
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [ARCamera](#arcamera)  
 **Children:** [BackgroundPlane](#backgroundplane)  
 
 ## BackgroundPlane
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [Camera](#camera)  
 **Children:** none  
@@ -85,28 +85,28 @@ Prefab provided by the Vuforia Framework to ...
 
 Contains the UI content
 
-**Relevant Components:** [[FlashlightButton|FlashlightButton]], [[Link|Link]]  
+**Udvide Components:** [[FlashlightButton|FlashlightButton]], [[Link|Link]]  
 **Active:** true  
 **Parent:** none  
 **Children:** [MenuPanel](#menupanel), [HistoryPanel](#historypanel), [MenuBar](#menubar), [Flashlight](#flashlight), [History](#history), [EnableDisableMenu](#enabledisablemenu), [Menu](#menu), [EnableDisableHistory](#enabledisablehistory), [StatusUpdate](#statusupdate)  
 
 ## MenuPanel
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** [FHWS](#fhws), [Facebook](#facebook)  
 
 ## FHWS
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [MenuPanel](#menupanel)  
 **Children:** none  
 
 ## Facebook
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [MenuPanel](#menupanel)  
 **Children:** none  
@@ -115,7 +115,7 @@ Contains the UI content
 
 The menu for the History
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** false  
 **Parent:** [Canvas](#canvas)  
 **Children:** [ButtonPanel](#buttonpanel), [History Scroll View](#history-scroll-view), [DeleteHandler](#deletehandler), [DeleteConfirmWindow](#deleteconfirmwindow)  
@@ -124,7 +124,7 @@ The menu for the History
 
 The Panel at the bottom of the history menu that contains the buttons to load the text of a specific target
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [HistoryPanel](#historypanel)  
 **Children:** [Scroll View](#scroll-view)  
@@ -133,7 +133,7 @@ The Panel at the bottom of the history menu that contains the buttons to load th
 
 GameObject that allows scrolling though the button panel
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [ButtonPanel](#buttonpanel)  
 **Children:** Viewport, Scrollbar Horizontal, Scrollbar Vertical  
@@ -142,7 +142,7 @@ GameObject that allows scrolling though the button panel
 
 This contains the scrollable content in the button panel. For each Target in the targetHistory.json file a [[LoadContentButton|Prefabs#loadcontentbutton]] gets created as a child of Content
 
-**Relevant Components:** [[HistoryScrollList|HistoryScrollList]]  
+**Udvide Components:** [[HistoryScrollList|HistoryScrollList]]  
 **Active:** true  
 **Parent:** Viewport  
 **Children:** none  
@@ -151,7 +151,7 @@ This contains the scrollable content in the button panel. For each Target in the
 
 The scroll view allows scrolling through the history text
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** Viewport, Scrollbar Horizontal, Scrollbar Vertical  
@@ -160,7 +160,7 @@ The scroll view allows scrolling through the history text
 
 The textfield in the history menu that displays the text of a target
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** Viewport    
 **Children:** none  
@@ -169,7 +169,7 @@ The textfield in the history menu that displays the text of a target
 
 This object contains the script for deleting a [[Target|Target]] from the history
 
-**Relevant Components:** [[DeleteHandler|DeleteHandler]]  
+**Udvide Components:** [[DeleteHandler|DeleteHandler]]  
 **Active:** true  
 **Parent:** [HistoryPanel](#historypanel)  
 **Children:** none    
@@ -178,7 +178,7 @@ This object contains the script for deleting a [[Target|Target]] from the histor
 
 The Window that pops up, when you click on the DeleteButton
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** false  
 **Parent:** [HistoryPanel](#historypanel)  
 **Children:** [Message](#message), [DeleteYesButton](#deleteyesbutton), [DeleteNoButton](#deletenobutton)    
@@ -187,7 +187,7 @@ The Window that pops up, when you click on the DeleteButton
 
 The message that appears on the [DeleteConfirmWindow](#deleteconfirmwindow)
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
 **Children:** none  
@@ -196,7 +196,7 @@ The message that appears on the [DeleteConfirmWindow](#deleteconfirmwindow)
 
 The button on the [DeleteConfirmWindow](#deleteconfirmwindow), that eventually deletes a target from the history
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
 **Children:** [YesText](#yestext)  
@@ -205,7 +205,7 @@ The button on the [DeleteConfirmWindow](#deleteconfirmwindow), that eventually d
 
 The text on the [DeleteYesButton](#deleteyesbutton), simply saying "Yes"
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [DeleteYesButton](#deleteyesbutton)    
 **Children:** none  
@@ -214,7 +214,7 @@ The text on the [DeleteYesButton](#deleteyesbutton), simply saying "Yes"
 
 The button on the [DeleteConfirmWindow](#deleteconfirmwindow), that closes the window 
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [DeleteConfirmWindow](#deleteconfirmwindow)    
 **Children:** [NoText](#notext)  
@@ -223,21 +223,21 @@ The button on the [DeleteConfirmWindow](#deleteconfirmwindow), that closes the w
 
 While it is called "NoText", this is indeed a text that appears on the [DeleteNoButton](#deletenobutton) and simply says "No"
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [DeleteNoButton](#deletenobutton)    
 **Children:** none  
 
 ## MenuBar
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## Flashlight
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
@@ -246,14 +246,14 @@ While it is called "NoText", this is indeed a text that appears on the [DeleteNo
 
 The Button the bring up the history menu
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## EnableDisableMenu
 
-**Relevant Components:** [[EnableDisableMenu|EnableDisableMenu]]  
+**Udvide Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
@@ -262,14 +262,14 @@ The Button the bring up the history menu
 
 The button to bring up the menu
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
 
 ## EnableDisableHistory
 
-**Relevant Components:** [[EnableDisableMenu|EnableDisableMenu]]  
+**Udvide Components:** [[EnableDisableMenu|EnableDisableMenu]]  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
@@ -278,7 +278,7 @@ The button to bring up the menu
 
 A textbox that is right now only used to tell the user when he has no internet connection
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [Canvas](#canvas)  
 **Children:** none  
@@ -288,7 +288,7 @@ A textbox that is right now only used to tell the user when he has no internet c
 Gets autocreated when you create a UI element.  
 Handles input, raycasting, and sending events
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
@@ -297,14 +297,14 @@ Handles input, raycasting, and sending events
 
 Prefab provided by the Vuforia Framework to ...
 
-**Relevant Components:** [[SimpleCloudHandler|SimpleCloudHandler]]  
+**Udvide Components:** [[SimpleCloudHandler|SimpleCloudHandler]]  
 **Active:** true  
 **Parent:** none  
 **Children:** [ImageTarget](#imagetarget)  
 
 ## ImageTarget
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** [CloudRecognition](#cloudrecognition)    
 **Children:** none  
@@ -313,7 +313,7 @@ Prefab provided by the Vuforia Framework to ...
 
 GameObject can load the text of most recently scannend target into [HistoryText](#historytext) 
 
-**Relevant Components:** [[ImportLastTarget|ImportLastTarget]]  
+**Udvide Components:** [[ImportLastTarget|ImportLastTarget]]  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
@@ -322,14 +322,14 @@ GameObject can load the text of most recently scannend target into [HistoryText]
 
 used for the creation/deletion of the [[LoadContentButtons|Prefabs#loadcontentbutton]] under [Content](#content)
 
-**Relevant Components:** [[SimpleObjectPool|SimpleObjectPool]]  
+**Udvide Components:** [[SimpleObjectPool|SimpleObjectPool]]  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
 
 ## LeanTouch
 
-**Relevant Components:**  
+**Udvide Components:**  
 **Active:** true  
 **Parent:** none  
 **Children:** none  
