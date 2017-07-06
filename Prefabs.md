@@ -43,7 +43,7 @@ Is a button on [LoadContentButton](#loadcontentbutton), that opens a window ([[D
 
 ## Image
 
-The Icon on the (DeleteButton)[#deletebutton]
+The Icon on the [DeleteButton](#deletebutton)
 
 **Relevant Components:**  
 **Active:** true  
