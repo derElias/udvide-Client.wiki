@@ -62,8 +62,8 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 
 **Test:** Scann Target  
 **Steps:**  
-1.) Start App
-2.) Focus Target with Camera  
+1.) Start App  
+2.) Focus Target with Camera at a distance of about 15-20cm  
 3.) Wait up to 5 seconds  
 **Expected Result:** Target Text gets displayed in the middle of the Target  
 **Observation:** after 3 seconds, Target Text gets displayed in the middle of the Target  
@@ -94,19 +94,19 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 
 
 //Some things to test
--> Scann a Target
--> Text gets displayed in the middle, focus works
--> Zoom in on the Text that gets displayed
--> Scann another Target  
--> Activate Flashlight
--> Scan a third target  
--> Deactivate Flashlight
--> Click on History
--> History shows the Text of the last scanned Target and has a scroll view with buttons for each Target that you scanned
--> When clicking on the Buttons, it'll bring up the text from the Target
--> When clicking on the delete Icon it will bring up a Window that asks you if you really want to delete this Target from your history
--> You can cancel the deletion by clicking No or clicking somewhere outside the Window
--> If you click yes the Target gets deleted from the history (and scrollbar refreshes) 
+-> Scann a Target  
+-> Text gets displayed in the middle, focus works  
+-> Zoom in on the Text that gets displayed  
+-> Scann another Target    
+-> Activate Flashlight  
+-> Scan a third target    
+-> Deactivate Flashlight  
+-> Click on History  
+-> History shows the Text of the last scanned Target and has a scroll view with buttons for each Target that you scanned  
+-> When clicking on the Buttons, it'll bring up the text from the Target  
+-> When clicking on the delete Icon it will bring up a Window that asks you if you really want to delete this Target from your history  
+-> You can cancel the deletion by clicking No or clicking somewhere outside the Window  
+-> If you click yes the Target gets deleted from the history (and scrollbar refreshes)   
 
 
 # TargetHistoryTest
