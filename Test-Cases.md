@@ -119,7 +119,7 @@ L: 100 Times
 2.) Click on History Icon  
 **Times to repeat:** L
 **Expected Result:** History Menu comes up, showing the Text of the most recently scanned Target and a Scroll View with Buttons for each Target that are stored in the targetHistory.json file. The text on the Button is the name of the Target  
-**Observation:** After repeating it 20 Times the history is opened but the Target name and the delete icon are not shown.
+**Observation:** After repeating it 20 Times the history is opened but the Target name and the delete icon are not shown. #20
 
 
 **Test:**  Menu Button
