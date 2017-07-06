@@ -22,21 +22,21 @@ The GameObject hirarchy of the scene
       * [Scroll View](#scroll-view)
         * [Viewport](#viewport)
           * [Content](#content)
-        * [Scrollbar Horizontal](#scrollbar-horizontal)
-          * [Sliding Area](#sliding-area)
-            * [Handle](#handle)
-        * [Scrollbar Vertical](#scrollbar-vertical)
-          * [Sliding Area](#sliding-area)
-            * [Handle](#handle)
+        * Scrollbar Horizontal
+          * Sliding Area
+            * Handle
+        * Scrollbar Vertical
+          * Sliding Area
+            * Handle
     * [History Scroll View](#history-scroll-view)
       * [Viewport](#viewport)
         * [HistoryText](#historytext)
-      * [Scrollbar Horizontal](#scrollbar-horizontal)
-        * [Sliding Area](#sliding-area)
-          * [Handle](#handle)
-      * [Scrollbar Vertical](#scrollbar-vertical)
-        * [Sliding Area](#sliding-area)
-          * [Handle](#handle)
+      * Scrollbar Horizontal
+        * Sliding Areaa
+          * Handle
+      * Scrollbar Vertical
+        * Sliding Area
+          * Handle
     * [DeleteHandler](#deletehandler)
     * [DeleteConfirmWindow](#deleteconfirmwindow)
       * [Message](#message)
@@ -150,48 +150,6 @@ For each Target in the targetHistory.json file a [[LoadContentButton|Prefabs#loa
 **Parent:** [Viewport](#viewport)  
 **Children:** none  
 
-## Scrollbar Horizontal
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Scroll View](#scroll-view)  
-**Children:** [Sliding Area](#sliding-area)  
-
-## Sliding Area
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Scrollbar Horizontal](#scrollbar-horizontal)  
-**Children:** none  
-
-## Handle
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Sliding Area](#sliding-area)  
-**Children:** none  
-
-## Scrollbar Verical
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Scroll View](#scroll-view)  
-**Children:** [Sliding Area](#sliding-area)  
-
-## Sliding Area
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Scrollbar Vertical](#scrollbar-vertical)  
-**Children:** [Handle](#handle)  
-
-## Handle
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Sliding Area](#sliding-area)  
-**Children:** none  
-
 ## History Scroll View
 
 **Relevant Components:**  
@@ -213,48 +171,6 @@ The textfield in the history menu that displays the text of a target
 **Relevant Components:**  
 **Active:** true  
 **Parent:** [Viewport](#viewport)    
-**Children:** none  
-
-## Scrollbar Horizontal
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [History Scroll View](#history-scroll-view)    
-**Children:** [Sliding Area](#sliding-area)  
-
-## Sliding Area
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Scrollbar Horizontal](#scrollbar-horizontal)  
-**Children:** [Handle](#handle)  
-
-## Handle
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Sliding Area](#sliding-area)  
-**Children:** none  
-
-## Scrollbar Vertical
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [History Scroll View](#history-scroll-view)    
-**Children:** [Sliding Area](#sliding-area)  
-
-## Sliding Area
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Scrollbar Vertical](#scrollbar-vertical)  
-**Children:** [Handle](#handle)  
-
-## Handle
-
-**Relevant Components:**  
-**Active:** true  
-**Parent:** [Sliding Area](#sliding-area)  
 **Children:** none  
 
 ## DeleteHandler
