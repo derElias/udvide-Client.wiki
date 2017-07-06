@@ -68,10 +68,12 @@ An 8x8cm marker seems to have a good size for our usage. It's not too big, so it
 **Test:** Scann Target  
 **Steps:**  
 1.) Start App  
-2.) Focus Target with Camera at a distance of about 15-20cm  
-3.) Wait up to 5 seconds  
+2.) Keep a distance of about about 15-20cm between target and device  
+3.) Focus the target with Camera  
+4.) Wait up to 5 seconds  
 **Expected Result:** Target Text gets displayed in the middle of the Target  
 **Observation:** after 3 seconds, Target Text gets displayed in the middle of the Target  
+
 
 **Test: Toggle Flashlight**   
 **Steps:**  
