@@ -14,9 +14,9 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Button|(deleteButton)[#deletebutton]|The Delete Button itself|
-|public|[[LoadContentButton|LoadContentButton]]|(loadContentButton)[#loadContentButton]|A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[Prefabs|#loadcontentbutton]|
-|private|[[DeleteHandler|Prefabs#deletehandler]]|(deleteHandler)[#deleteHandler]|The Component [[DeleteHandler|DeleteHandler]] of the GameObject [[DeleteHandler|Prefabs#deletehandler]]|
+|public|Button|€deleteButton](#deletebutton)|The Delete Button itself|
+|public|[[LoadContentButton|LoadContentButton]]|[loadContentButton](#loadContentButton)|A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[Prefabs|#loadcontentbutton]|
+|private|[[DeleteHandler|Prefabs#deletehandler]]|[deleteHandler](#deleteHandler)|The Component [[DeleteHandler|DeleteHandler]] of the GameObject [[DeleteHandler|Prefabs#deletehandler]]|
 
 ## Methods
 
