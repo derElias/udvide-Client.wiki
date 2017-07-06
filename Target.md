@@ -1,3 +1,7 @@
+[<div align="left">Go To: SimpleObjectPool](https://github.com/derElias/udvide-Client/wiki/SimpleObjectPool)
+
+---
+
 # Target
 
 `public class Target`  
@@ -54,3 +58,7 @@ Simple setter method. Sets the value of [text](#text).
 |Parameters||
 |---|---|
 |text|string: the string you want to put into [text](#text)|
+
+---
+
+[<div align="right">Go To: TargetContainer](https://github.com/derElias/udvide-Client/wiki/TargetContainer)
