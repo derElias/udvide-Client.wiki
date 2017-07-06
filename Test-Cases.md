@@ -46,11 +46,11 @@ We tested 3 different distances: 10cm (S), 20cm (M), 30cm (L) and 3 different si
 
 What distance do people have, when they track a marker?  
 We used a 8x8cm marker and measured the distance someone used at his first attempt to scan the marker and again when he got the text:  
-Person 1: 25cm -> 15cm
-Person 2: 10cm -> 15cm
-Person 3: 20cm -> 20cm
-Person 4: 15cm -> 15cm
-Person 5: 35cm -> 20cm
+Person 1: 25cm -> 15cm  
+Person 2: 10cm -> 15cm  
+Person 3: 20cm -> 20cm  
+Person 4: 15cm -> 15cm  
+Person 5: 35cm -> 20cm  
 
 ### Conclusion
 The Average time to display the Text is about 3 seconds and the time doesn't really vary when the marker gets harder to track.  
