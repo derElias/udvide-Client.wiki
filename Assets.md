@@ -17,10 +17,6 @@ Use the [Vuforia SDK](https://developer.vuforia.com/downloads/sdk) to build Andr
 [Lean Touch](https://www.assetstore.unity3d.com/en/#!/content/30111) is an input library that makes handling gestures (e.g. Pinch, Twist) incredibly easy across all devices and resolutions.
 
 
-# JsonUtility
-
-Utility functions for working with [JSON data](https://docs.unity3d.com/ScriptReference/JsonUtility.html).
-
 # FrameWork
 
 We had to make a fast decision about which Framework we use, so we tested two of the best AR Frameworks available.
@@ -40,7 +36,7 @@ affordable Framework ("ARToolKit") ?
 
 **Contra**
 
-1. Pricing
+1. Pricing/Limited Usage
 
 ### ARToolKit
 
@@ -58,7 +54,8 @@ affordable Framework ("ARToolKit") ?
 
 ### Decision
 
-Because of the short Development time and the functions, that are already implemented in Vuforia we decided to use it.
+Because of the short Development time and the functions, that are already implemented in Vuforia we decided to use it.  
+Although the free version of Vuforia has some limitations, it is good enough for our project.
 
 ---
 
