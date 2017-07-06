@@ -20,7 +20,7 @@ The GameObject hirarchy of the scene
   * [HistoryPanel](#historypanel)
     * [ButtonPanel](#buttonpanel)
       * [Scroll View](#scroll-view)
-        * [Viewport](#viewport)
+        * Viewport
           * [Content](#content)
         * Scrollbar Horizontal
           * Sliding Area
@@ -29,7 +29,7 @@ The GameObject hirarchy of the scene
           * Sliding Area
             * Handle
     * [History Scroll View](#history-scroll-view)
-      * [Viewport](#viewport)
+      * Viewport
         * [HistoryText](#historytext)
       * Scrollbar Horizontal
         * Sliding Areaa
