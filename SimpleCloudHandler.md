@@ -40,13 +40,6 @@ Component of [[CloudRecognition|AR Scene#cloudrecognition]]
 ||[IEnumerator]()|[GetTextFromWWW](#GetTextFromWWW)|Coroutine receives the [targetName](#targetName),[url](#url),[ip](#ip)|
 ||[void]()|[MoveToCenter](#MoveToCenter)|receives [go](#go)|
 
-### mCloudRecoBehaviour   
-### mImageTracker   
-### mIsScanning   
-### mTargetMetadata   
-### ImageTargetTemplate   
-### mBundleInstance
-
 
 ### ip   
 
