@@ -5,7 +5,7 @@
 # DeleteHandler
 
 `public class DeleteHandler : MonoBehaviour`  
-Script to toggle [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]] and to delete Targets from the history  
+Script to toggle a confirm window and to delete Targets from the history  
 Component of: [[DeleteHandler|AR Scene#deletehandler]]  
 [Sourcecode]()
 
@@ -14,9 +14,9 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|GameObject|[deleteConfirmWindow](#deleteconfirmwindow)|The GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]|
-|public|Text|[message](#message)|The text shown by [[Message|AR Scene#message]]|
-|public|[[[[HistoryScrollList|HistoryScrollList]]|[scrollList](#scrolllist)|A reference to the [[HistoryScrollList|HistoryScrollList]] Component of [[Content|AR Scene#content]]|
+|public|GameObject|[deleteConfirmWindow](#deleteconfirmwindow)|The window to toggle|
+|public|Text|[message](#message)|A reference to the textfield that showns the delete message|
+|public|[[HistoryScrollList|HistoryScrollList]]|[scrollList](#scrolllist)|The scroll list to update the view after deleting a target|
 |private|string|[targetName](#targetname)|The name of the Target that should get deleted|
 
 ## Methods
@@ -24,15 +24,16 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 |Access|Returns|Method|Comment|
 |---|---|---|---|
 ||void|[Update()](#update)|Close the DeleteConfirmWindow, when it was not clicked|
-|private|bool|[ClickedWindowOrChild()](#clickedwindoworchild)|checks if the last click was on the DeleteConfirmWindow|
 |public|void|[DeleteYes()](#deleteyes)|Delete the Target|
 |public|void|[DeleteNo()](#deleteno)|close the DeleteConfirmWindow|
 |public|void|[Setup(string targetName)](#setup)|Setup the DeleteHandler|	
+|private|bool|[ClickedWindowOrChild()](#clickedwindoworchild)|checks if the last click was on the DeleteConfirmWindow|
 
 # Fields
 
 ### deleteConfirmWindow
 `public GameObject deleteConfirmWindow`  
+The window that will pop up
 The GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]
 
 ### message
@@ -53,14 +54,6 @@ The name of the Target that should get deleted
 `void Update()`
 Checks where the user clicked last. Closes the DeleteConfirmWindow if the click was not on the window, its children objects or the DelteButton that calls the window.  
 
-### ClickedWindowOrChild
-`private bool ClickedWindowOrChild()`
-Returns true when the last clicked Gameobject was the DeleteConfirmWindow or one of its children, else return false.
-
-|Returns||
-|---|---|
-|bool|true when the last clicked GameObject was the DeleteConfirmWindow or one of its children|
-
 ### DeleteYes
 `public void DeleteYes()`  
 Delete the Target in the History with targetName as its name, close the DeleteConfirmWindow and Refresh the Button Scroll View.
@@ -76,6 +69,14 @@ Put the name of the Target in targetName, change the text in message accordingly
 |Parameters||
 |---|---|
 |targetName|string: Name of the Target that should get deleted|
+
+### ClickedWindowOrChild
+`private bool ClickedWindowOrChild()`
+Returns true when the last clicked Gameobject was the DeleteConfirmWindow or one of its children, else return false.
+
+|Returns||
+|---|---|
+|bool|true when the last clicked GameObject was the DeleteConfirmWindow or one of its children|
 
 ---
 
