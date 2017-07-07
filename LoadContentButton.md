@@ -16,7 +16,7 @@ Component of [[LoadContentButton|Prefabs#loadcontentbutton]]
 |---|---|---|---|
 |public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|[button](#button)|The button itself|
 |public|[Text](https://docs.unity3d.com/ScriptReference/UI.Text.html)|[nameLabel](#namelabel)|The text on the button|
-|private|[[Target|Target]]|[target](#target)|Will load the text from this target into [[historyText|AR Scene#historytext]]|
+|private|[[Target|Target]]|[target](#target)|target with the text for the history|
 |private|[[HistoryScrollList|HistoryScrollList]]|[scrollList](#scrolllist)|A reference to the [[HistoryScrollList|HistoryScrollList]] Component of the parent GameObject [[Content|AR Scene#content]]|
 
 ## Methods
@@ -39,7 +39,7 @@ The text that gets displayed on the Button
 
 ### target
 `private Target target`  
-The [[Target|Target]] the Button was made for. The button will load the text from this target
+The [[Target|Target]] the Button was made for. The button will load the text from this target, which will eventually be put into the textfield for the history
 
 ### scrollList
 `private HistoryScrollList scrollList`  
