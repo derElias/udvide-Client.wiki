@@ -75,11 +75,6 @@ If a test is going wrong please open an issue with the Test Case and Observation
 **Expected Result:**  What should happen   
 **Observation:**  What actually happens   
 
-**Testing Times**   
-S: 25 Times   
-M: 50 Times   
-L: 100 Times      
-
 
 **Test:** Scan Target    
 **Steps:**    
@@ -87,68 +82,81 @@ L: 100 Times
 2.) Keep a distance of about about 15-20cm between target and device    
 3.) Focus the target with Camera    
 4.) Wait up to 5 seconds   
-**Times to repeat:** S    
-**Expected Result:** Target Text gets displayed in the middle of the Target   
-**Observation:** after 3 seconds, Target Text gets displayed in the middle of the Target     
+**Times to repeat:** about 30 times with diffrent targets    
+**Expected Result:** Target Text gets displayed in the middle of the target   
+**Observation:** after 3 seconds, Target Text gets displayed in the middle of the target     
 
 
 **Test:** Toggle Flashlight      
 **Steps:**    
 1.) Click on the Flashlight Icon   
 2.) Wait a moment, then click it again    
-**Times to repeat:** L   
+**Times to repeat:** 50   
 **Expected Result:** Flashlight turns on/off when the button is pushed    
-**Observation: **   Flashlight allways turns on/off   
-
+**Observation:**   Flashlight always turns on/off   
 
 **Test:** History Menu   
 **Steps:**    
 1.) Start App     
 2.) Click on History Icon   
-**Times to repeat:** L   
+**Times to repeat:** 100   
 **Expected Result:** History Menu comes up, showing the Text of the most recently scanned Target and a Scroll View with Buttons for each Target that are stored in the targetHistory.json file. The text on the Button is the name of the Target    
-**Observation:** After repeating it for about 20 Times the history is opened but the Target name and the delete icon are not shown. The buttons are still there and working. see issue [#20](https://github.com/derElias/udvide-Client/issues/20)   
+**Observation:** After repeating it for about 25 Times the history is opened but the Target name and the delete icon are not shown. The buttons are still there and working. see issue [#20](https://github.com/derElias/udvide-Client/issues/20)   
 
 
 **Test:**  Menu Button    
 **Steps:**   
 1.) Start App  
 2.) Click on the Menu Button   
-**Times to repeat:** L    
-**Expected Result:** Menu is allways shown up/closed when button is pushed. If the History is open this should be closed.  
-**Observation:** History is allways closed and menu is allways shown up.   
+**Times to repeat:** 100   
+**Expected Result:** Menu is always shown up/closed when button is pushed. If the History is open this should be closed.  
+**Observation:** History is always closed and menu is always shown up.   
 
 **Test:** Smoke Test   
 **Steps:**    
-1.) Open the Application    
-2.) Scan a few Targets with flashlight on/off   
-3.) Zoom in and out   
-4.) Click the Menu button a few times   
-5.) Click the History button a few times   
-6.) Delete some scanned Targets from the History    
-7.) Press the Scan and FHWS Buttons   
-8.) Scan another Targets   
-9.) Minimize the application and open it again   
-10.) Scan another Targets   
-**Times to repeat:** M   
+0.) What to do  
+--> expected outcome  
+1.) Start the Application  
+--> Launch the app without problems  
+2.) Check if the Camera focus works  
+--> Camera focus works  
+3.) Scan a Target with flashlight on/off   
+--> Target text gets displayed in the middle of the target  
+4.) Click on the flashlight icon a few times  
+--> toggles the flashlight of the device  
+5.) Scan another target  
+--> Target text gets displayed in the middle of the target  
+6.) Pinch/Spread the text of a target  
+--> Text changes size, but remains in the middle of the target  
+7.) Scan more targets  
+--> text gets displayed as expected  
+8.) Click the Menu button  
+--> Menus comes up  
+9.) Press the FHWS button   
+--> opens the fhws.de site in the browser  
+10.) Press the Facebook button   
+--> shows the fhws facebook site (in the facebook app if it exists else open in browser)  
+11.) Click the History button  
+--> Brings up the history menu, with the text of the most recently scanned target and a scroll view with buttons for each target in the targetHistory.json file  
+12.) Scroll through the buttons  
+--> scrolling works  
+13.) Click on the buttons  
+--> brings up the text of the target the button was made for   
+14.) Click on the delete icon to delete some scanned Targets from the History    
+--> The Targets get removed from the history and their buttons disappears  
+15.) Now scan some more targets  
+--> once again no problems with scanning  
+16.) Open the history menu again  
+--> the text of the most recently scanned target gets shown and there is a button for each target in the current history  
+17.) Minimize the application and open it again   
+--> no crash, you can continue using the app as normal  
+18.) Scan another Targets  
+--> no problem  
+19.) Check the History again  
+--> results as expected  
+**Times to repeat:** 20   
 **Expected Result:** The application is allways working as it should, no crashes or frezzes.   
 **Observation:**   The app works as it should.   
-
-//Some things to test  
--> Scann a Target  
--> Text gets displayed in the middle, focus works  
--> Zoom in on the Text that gets displayed  
--> Scan another Target    
--> Activate Flashlight  
--> Scan a third target    
--> Deactivate Flashlight  
--> Click on History  
--> History shows the Text of the last scanned Target and has a scroll view with buttons for each Target that you scanned  
--> When clicking on the Buttons, it'll bring up the text from the Target  
--> When clicking on the delete Icon it will bring up a Window that asks you if you really want to delete this Target from your history  
--> You can cancel the deletion by clicking No or clicking somewhere outside the Window  
--> If you click yes the Target gets deleted from the history (and scrollbar refreshes)   
-
 
 # TargetHistoryTest
 
