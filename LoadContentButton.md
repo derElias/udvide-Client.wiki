@@ -49,8 +49,7 @@ A reference to the [[HistoryScrollList|HistoryScrollList]] Component of [[Conten
 
 ### Start
 `void Start()`  
-See [MonoBehaviour.Start](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Start.html?_ga=2.106201923.1728625481.1499078942-403040647.1490457354)  
-Adds a Listener to button, so whenever the button gets clicked call [HandleClick()](#handleclick).
+Adds a Listener to [button](#button), so whenever the button gets clicked call [HandleClick()](#handleclick).
 
 ### HandleClick
 `public void HandleClick()`  
