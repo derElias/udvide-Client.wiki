@@ -92,7 +92,7 @@ L: 100 Times
 **Observation:** after 3 seconds, Target Text gets displayed in the middle of the Target     
 
 
-**Test: Toggle Flashlight**      
+**Test:** Toggle Flashlight      
 **Steps:**    
 1.) Click on the Flashlight Icon   
 2.) Wait a moment, then click it again    
@@ -107,7 +107,7 @@ L: 100 Times
 2.) Click on History Icon   
 **Times to repeat:** L   
 **Expected Result:** History Menu comes up, showing the Text of the most recently scanned Target and a Scroll View with Buttons for each Target that are stored in the targetHistory.json file. The text on the Button is the name of the Target    
-**Observation:** After repeating it 20 Times the history is opened but the Target name and the delete icon are not shown. #20   
+**Observation:** After repeating it for about 20 Times the history is opened but the Target name and the delete icon are not shown. The buttons are still there and working. see issue [#20](https://github.com/derElias/udvide-Client/issues/20)   
 
 
 **Test:**  Menu Button    
