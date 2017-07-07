@@ -11,6 +11,7 @@
 1. Go to [Vuforias DevPortal](https://developer.vuforia.com/) and add a license key
 1. Then add a Cloud Database under Target Manager ***[HowTo](https://www.youtube.com/watch?v=ebPJjdkRW8g&t=547s)***
 1. Open the Unity Project and open the AR Scene under UdvideScripts folder
-1. ... put license keys ...
+1. Click on the ARCamera Gameobject and click on open Vuforia configuration in the inspector  
+1. Add your App license key in the corresponding field  
 ---
 [<div align="right">Go To: Scripting](https://github.com/derElias/udvide-Client/wiki/Scripting)
