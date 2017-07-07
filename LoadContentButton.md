@@ -14,10 +14,10 @@ Component of [[LoadContentButton|Prefabs#loadcontentbutton]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|button|The button itself|
-|public|[Text](https://docs.unity3d.com/ScriptReference/UI.Text.html)|nameLabel|The text on the button|
-|private|[[Target|Target]]|target|The Target the button was made for|
-|private|HistoryScrollList|scrollList|A reference to the [[HistoryScrollList|HistoryScrollList]] Component of the parent GameObject [[Content|AR Scene#content]]|
+|public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|[button](#button)|The button itself|
+|public|[Text](https://docs.unity3d.com/ScriptReference/UI.Text.html)|[nameLabel](#namelabel)|The text on the button|
+|private|[[Target|Target]]|[target](#target)|Will load the text from this target into [[historyText|AR Scene#historytext]]|
+|private|[[HistoryScrollList|HistoryScrollList]]|[scrollList](#scrolllist)|A reference to the [[HistoryScrollList|HistoryScrollList]] Component of the parent GameObject [[Content|AR Scene#content]]|
 
 ## Methods
 
@@ -31,7 +31,7 @@ Component of [[LoadContentButton|Prefabs#loadcontentbutton]]
 
 ### button
 `public Button button`  
-The button gameobject for this class
+A reference to the button Script of itself
 
 ### nameLabel
 `public Text nameLabel`  
@@ -39,7 +39,7 @@ The text that gets displayed on the Button
 
 ### target
 `private Target target`  
-The [[Target|Target]] the Button was made for
+The [[Target|Target]] the Button was made for. The button will load the text from this target
 
 ### scrollList
 `private HistoryScrollList scrollList`  
