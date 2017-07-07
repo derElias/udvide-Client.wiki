@@ -62,9 +62,11 @@ Removes all Buttons from the scroll View and then adds a Button for each Target 
 
 ### SetText
 `public void SetText(string text)`  
-set the text for the historyText
+set the text in [historyText](#historytext)
 
-
+|Parameters||
+|---|---|
+|text|string: the text for the history|
 ---
 
 [<div align="right">Go To: ImportLastTarget](https://github.com/derElias/udvide-Client/wiki/ImportLastTarget)
