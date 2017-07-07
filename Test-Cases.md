@@ -2,68 +2,55 @@
 
 ---
 
-WIP
-
 # Scanning Test 
 Testing the time (in seconds) it takes from tracking a Target to displaying the Text  
-We tested 3 different distances: 10cm (S), 20cm (M), 30cm (L) and 3 different sizes for the Target: 6x6cm (S), 8x8cm (M), 10x10cm (L) with different devices
+We tested 3 different distances: 10cm, 20cm, 30cm and 3 different sizes for the Target: 6x6cm, 8x8cm, 10x10cm with different devices
 
-### OnePlus 3
-|Target|Distance|Time 1|Time 2|Time 3|
-|---|---|---|---|---|
-|S|S|4|3|3|
-|S|M|3|2|2|
-|S|L|3|3|3|
-|M|S|4|4|3|
-|M|M|3|3|4|
-|M|L|3|3|3|
-|L|S|3|2|2|
-|L|M|3|4|2|
-|L|L|3|2|4|
 
 ### HTC Desire X 
-
 |Target|Distance|Time 1|Time 2|Time 3|
 |---|---|---|---|---|
-|S|S|3|-|5|
-|S|M|-|-|-|
-|S|L|-|-|-|
-|M|S|3|3|5|
-|M|M|3|-|4|
-|M|L|3|-|-|
-|L|S|3|2|2|
-|L|M|3|4|-|
-|L|L|3|2|4|
+|6x6cm|10cm|3|-|5|
+|6x6cm|20cm|-|-|-|
+|6x6cm|30cm|-|-|-|
+|8x8cm|10cm|3|3|5|
+|8x8cm|20cm|3|-|4|
+|8x8cm|30cm|3|-|-|
+|10x10cm|10cm|3|2|2|
+|10x10cm|20cm|3|4|-|
+|10x10cm|30cm|3|2|4|
 
 ### VGA Webcam 
 |Target|Distance|Time 1|Time 2|Time 3|
 |---|---|---|---|---|
-|S|S|4|3|3|
-|S|M|-|3|-|
-|S|L|-|-|-|
-|M|S|3|2|3|
-|M|M|5|3|-|
-|M|L|-|-|-|
-|L|S|3|2|3|
-|L|M|2|3|3|
-|L|L|-|4|2|
+|6x6cm|10cm|4|3|3|
+|6x6cm|20cm|-|3|-|
+|6x6cm|30cm|-|-|-|
+|8x8cm|10cm|3|2|3|
+|8x8cm|20cm|5|3|-|
+|8x8cm|30cm|-|-|-|
+|10x10cm|10cm|3|2|3|
+|10x10cm|20cm|2|3|3|
+|10x10cm|30cm|-|4|2|
 
-### Samsung Galaxy A3
 
+### OnePlus 3
 |Target|Distance|Time 1|Time 2|Time 3|
 |---|---|---|---|---|
-|S|S|2|3|3|
-|S|M|-|-|-|
-|S|L|-|-|-|
-|M|S|3|2|2|
-|M|M|4|3|3|
-|M|L|-|-|3|
-|L|S|3|2|2|
-|L|M|3|3|3|
-|L|L|3|-|3|
+|6x6cm|10cm|4|3|3|
+|6x6cm|20cm|3|2|2|
+|6x6cm|30cm|3|3|3|
+|8x8cm|10cm|4|4|3|
+|8x8cm|20cm|3|3|4|
+|8x8cm|30cm|3|3|3|
+|10x10cm|10cm|3|2|2|
+|10x10cm|20cm|3|4|2|
+|10x10cm|30cm|3|2|4|
+
 
 ### What distance do people have, when they track a marker?  
-We used a 8x8cm marker and measured the distance between device and marker.  
+We let our test candidates scan a target and measured the distance between device and marker.  
+We used the HTC Desire X and a 8x8cm marker  
 First value is the persons first attempt to scan the marker, second value is when the text got displayed:  
 Person 1: 25cm -> 15cm  
 Person 2: 10cm -> 15cm  
@@ -72,8 +59,9 @@ Person 4: 15cm -> 15cm
 Person 5: 35cm -> 20cm  
 
 ### Conclusion
-The Average time to display the Text is about 3 seconds and the time doesn't really vary when the marker gets harder to track.  
-An 8x8cm marker seems to have a good size for our usage. It's not too big, so it won't take up too much space, but it's also not too small so the tracking is still good enough for medium range.
+The Average time to display the Text is about 3 seconds and the time doesn't really vary when the marker gets harder to track. Changing the marker size or the distance to it seems to have similar results for the tracking.  
+The Camera is obviously very important for the tracking. With a good camera you are able to track a smaller targer or at a bigger distance.  
+An 8x8cm marker seems to have a good size for our usage. It's not too big, so it won't take up too much space, but it's also not too small so the tracking is still good enough for medium range even without a good Camera.
 
 # Final Test Case
 
@@ -93,7 +81,7 @@ M: 50 Times
 L: 100 Times      
 
 
-**Test:** Scann Target    
+**Test:** Scan Target    
 **Steps:**    
 1.) Start App     
 2.) Keep a distance of about about 15-20cm between target and device    
@@ -150,7 +138,7 @@ L: 100 Times
 -> Scann a Target  
 -> Text gets displayed in the middle, focus works  
 -> Zoom in on the Text that gets displayed  
--> Scann another Target    
+-> Scan another Target    
 -> Activate Flashlight  
 -> Scan a third target    
 -> Deactivate Flashlight  
