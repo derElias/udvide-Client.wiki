@@ -40,29 +40,56 @@ Component of [[CloudRecognition|AR Scene#cloudrecognition]]
 ||[IEnumerator]()|[GetTextFromWWW](#GetTextFromWWW)|Coroutine receives the [targetName](#targetName),[url](#url),[ip](#ip)|
 ||[void]()|[MoveToCenter](#MoveToCenter)|receives [go](#go)|
 
+## Methods
 
-### ip   
+### Start
+`void Start()`   
 
-`string ip`   
+Defines [mCloudRecoBehaviour](#mCloudRecoBehaviour) and calls [RegisterEventHandler](https://library.vuforia.com/sites/default/api/unity/classVuforia_1_1VirtualButtonAbstractBehaviour.html#a9ed93c62c3b0e6d57f1ee7e83dbaa787)   
+
+### Update   
+`void Update()`   
+
+Calls every Frame [MoveToCenter](#MoveToCenter) and looks after the internet reachability.
+
+### OnInitialized
+`public void OnInitialized()`   
+
+Shows if the Cloud Reco is initialized.
 
 
+### OnInitError
+`public void OnInitError(TargetFinder.InitState initError)`   
+
+Shows if there are any initialize errors.
+
+### OnUpdateError
+`public void OnUpdateError(TargetFinder.UpdateState updateError)`   
+
+Shows if there are any update errors.
+
+### OnStateChanged
+`public void OnStateChanged(bool scanning)`   
+
+Set [mIsScanning](#mIsScanning) to true if the app is scanning
+
+### ChangeScannState
+`public void ChangeScannState()   `
+
+Sets the scanning to true or false if a Target is recognized.
 
 
-### Text
+### OnNewSearchResult
+`public void OnNewSearchResult(TargetFinder.TargetSearchResult targetSearchResult)`   
 
-`GameObject Text`
+Calls the [Text](#Text) Destroyer, [GetTextFromWWW](#GetTextFromWWW) and change [mTargetMetadata](#mTargetMetadata)
 
-The used ImageTarget
+### MoveToCenter
+`void MoveToCenter(GameObject go)`   
 
+Sets the [Text](#Text) in the middle of the Target.
 
-### statusUpdate
-
-`TextMeshProUGUI statusUpdate`
-
-Status of the Internet Connection
- 
-
-# Coroutine
+## Coroutine
 
 ### GetTextFromWWW
 
