@@ -1,8 +1,5 @@
 # Udvide
 
-![](http://www.meier-motorsport.ch/images/Work_in_Progress_Header.png)
-
-
 ## What Is Udvide ?
 
 Udvide is an interactive application using AR to show informations about the scanned objects. Udvide was created as part of a programming project at the "Hochschule für angewandte Wissenschaften Würzburg-Schweinfurt". 
