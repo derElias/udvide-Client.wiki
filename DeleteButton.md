@@ -16,7 +16,7 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 |---|---|---|---|
 |public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|[deleteButton](#deletebutton)|The Delete Button itself|
 |public|[[LoadContentButton|LoadContentButton]]|[loadContentButton](#loadContentButton)|A reference to the [[LoadContentButton|LoadContentButton]] component of a Gameobject|
-|private|[[DeleteHandler|Prefabs#deletehandler]]|[deleteHandler](#deleteHandler)|The Component [[DeleteHandler|DeleteHandler]] of the GameObject [[DeleteHandler|Prefabs#deletehandler]]|
+|private|[[DeleteHandler|DeleteHandler]]|[deleteHandler](#deleteHandler)|The Component [[DeleteHandler|DeleteHandler]] of the GameObject [[DeleteHandler|Prefabs#deletehandler]]|
 
 ## Methods
 
