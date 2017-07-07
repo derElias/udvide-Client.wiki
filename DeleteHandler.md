@@ -23,7 +23,7 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 
 |Access|Returns|Method|Comment|
 |---|---|---|---|
-||void|[Update()](#update)|Close the DeleteConfirmWindow, when it was not clicked|
+||void|[Update()](#update)|Close the [deleteConfirmWindow](#deleteconfirmwindow), when it was not clicked|
 |public|void|[DeleteYes()](#deleteyes)|Delete the Target|
 |public|void|[DeleteNo()](#deleteno)|close the DeleteConfirmWindow|
 |public|void|[Setup(string targetName)](#setup)|Setup the DeleteHandler|	
@@ -33,16 +33,18 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 
 ### deleteConfirmWindow
 `public GameObject deleteConfirmWindow`  
-The window that will pop up
-The GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]
+The window that will be opend/closed  
+In our case, the GameObject [[DeleteConfirmWindow|AR Scene#deleteconfirmwindow]]
 
 ### message
 `public Text message`  
-The text shown by [[Message|AR Scene#message]]
+The text that showns the message for the deletion  
+In our case, [[Message|AR Scene#message]]
 
 ### scrollList
 `public HistoryScrollList scrollList`  
-A reference to the [[HistoryScrollList|HistoryScrollList]] Component of [[Content|AR Scene#content]]
+The scroll list to update the view after deleting a target.  
+In our case, a reference to the [[HistoryScrollList|HistoryScrollList]] Component of [[Content|AR Scene#content]]
 
 ### targetName
 `private string targetName`  
@@ -60,23 +62,23 @@ Delete the Target in the History with targetName as its name, close the DeleteCo
 
 ### DeleteNo
 `public void DeleteNo()`  
-close the DelteConfirmWindow.
+close [delteConfirmWindow](#deleteconfirmwindow).
 
 ### Setup
 `public void Setup(string targetName)`  
-Put the name of the Target in targetName, change the text in message accordingly and set the DeleteConfirmWindow active.
+Put the name of the Target in targetName, change the text in message accordingly and set [deleteConfirmWindow](#deleteconfirmwindow) active.
 
 |Parameters||
 |---|---|
-|targetName|string: Name of the Target that should get deleted|
+|targetName|string: Name of the [[Target|Target]] that should get deleted|
 
 ### ClickedWindowOrChild
 `private bool ClickedWindowOrChild()`
-Returns true when the last clicked Gameobject was the DeleteConfirmWindow or one of its children, else return false.
+Returns true when the last clicked Gameobject was [deleteConfirmWindow](#deleteconfirmwindow) or one of its children, else return false.
 
 |Returns||
 |---|---|
-|bool|true when the last clicked GameObject was the DeleteConfirmWindow or one of its children|
+|bool|true when the last clicked GameObject was the [deleteConfirmWindow](#deleteconfirmwindow) or one of its children|
 
 ---
 
