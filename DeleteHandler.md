@@ -14,8 +14,8 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|GameObject|[deleteConfirmWindow](#deleteconfirmwindow)|The window to toggle|
-|public|Text|[message](#message)|A reference to the textfield that showns the delete message|
+|public|[GameObject](https://www.google.de/search?q=unity+gameobject&ie=utf-8&oe=utf-8&client=firefox-b&gfe_rd=cr&ei=erlfWd6QNMmK8Qeq2ZfQBw)|[deleteConfirmWindow](#deleteconfirmwindow)|The window to toggle|
+|public|[Text](https://unity3d.com/de/learn/tutorials/topics/user-interface-ui/ui-text)|[message](#message)|A reference to the textfield that showns the delete message|
 |public|[[HistoryScrollList|HistoryScrollList]]|[scrollList](#scrolllist)|The scroll list to update the view after deleting a target|
 |private|string|[targetName](#targetname)|The name of the Target that should get deleted|
 
