@@ -25,9 +25,9 @@ Component of: [[DeleteHandler|AR Scene#deletehandler]]
 |---|---|---|---|
 ||void|[Update()](#update)|Close the [deleteConfirmWindow](#deleteconfirmwindow), when it was not clicked|
 |public|void|[DeleteYes()](#deleteyes)|Delete the Target|
-|public|void|[DeleteNo()](#deleteno)|close the DeleteConfirmWindow|
+|public|void|[DeleteNo()](#deleteno)|close the [deleteConfirmWindow](#deleteconfirmwindow)|
 |public|void|[Setup(string targetName)](#setup)|Setup the DeleteHandler|	
-|private|bool|[ClickedWindowOrChild()](#clickedwindoworchild)|checks if the last click was on the DeleteConfirmWindow|
+|private|bool|[ClickedWindowOrChild()](#clickedwindoworchild)|checks if the last click was on the [deleteConfirmWindow](#deleteconfirmwindow)|
 
 # Fields
 
