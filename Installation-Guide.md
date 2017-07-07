@@ -13,5 +13,6 @@
 1. Open the Unity Project and open the AR Scene under UdvideScripts folder
 1. Click on the ARCamera Gameobject and click on open Vuforia configuration in the inspector  
 1. Add your App license key in the corresponding field  
+1. Click on the CloudRecognition and add the ip address of the server in the ip field
 ---
 [<div align="right">Go To: Scripting](https://github.com/derElias/udvide-Client/wiki/Scripting)
