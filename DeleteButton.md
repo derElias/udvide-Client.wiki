@@ -14,8 +14,8 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 ## Fields  
 |Access|Type|Name|Comment|
 |---|---|---|---|
-|public|Button|[deleteButton](#deletebutton)|The Delete Button itself|
-|public|[[LoadContentButton|LoadContentButton]]|[loadContentButton](#loadContentButton)|A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[LoadContentButton|Prefabs#loadcontentbutton]]|
+|public|[Button](https://docs.unity3d.com/ScriptReference/UI.Button.html)|[deleteButton](#deletebutton)|The Delete Button itself|
+|public|[[LoadContentButton|LoadContentButton]]|[loadContentButton](#loadContentButton)|A reference to the [[LoadContentButton|LoadContentButton]] component of a Gameobject|
 |private|[[DeleteHandler|Prefabs#deletehandler]]|[deleteHandler](#deleteHandler)|The Component [[DeleteHandler|DeleteHandler]] of the GameObject [[DeleteHandler|Prefabs#deletehandler]]|
 
 ## Methods
@@ -29,11 +29,11 @@ Component of [[DeleteButton|Prefabs#deletebutton]]
 
 ### deleteButton
 `public Button deleteButton`  
-the Delete Button itself
+A reference to the Button script of the button itself
 
 ### loadContentButton
 `public LoadContentButton loadContentButton`  
-A reference to the [[LoadContentButton|LoadContentButton]] component of the parent GameObject [[LoadContentButton|Prefabs#loadcontentbutton]]
+A reference to the [[LoadContentButton|LoadContentButton]] component of a Gameobject (in our case, the parent GameObject [[LoadContentButton|Prefabs#loadcontentbutton]])
 
 ### deleteHandler
 `private DeleteHandler deleteHandler`  
